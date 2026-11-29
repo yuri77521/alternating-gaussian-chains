@@ -20,6 +20,11 @@ def prepare(work):
                 (STUDY / "upstream-files.sha256").read_text("utf-8").splitlines())
     if hashlib.sha256(manifest.read_bytes()).hexdigest() != pins["lean/lake-manifest.json"]:
         raise ValueError("Run setup first and use its hash-verified Lake manifest")
+    prepare_manifest(manifest)
+
+
+def prepare_manifest(manifest, already_installed=False):
+    """Materialize packages at the revisions in an already authenticated manifest."""
     lock = json.loads(manifest.read_text("utf-8"))
     packages = manifest.parent / lock["packagesDir"]
     packages.mkdir(parents=True, exist_ok=True)
@@ -28,6 +33,8 @@ def prepare(work):
         revision = pkg["rev"]
         tag = pkg["inputRev"]
         if not target.exists():
+            if already_installed:
+                raise ValueError(f"Missing preinstalled package: {pkg['name']}")
             with tempfile.TemporaryDirectory(dir=packages) as stage:
                 repo = Path(stage) / "checkout"
                 subprocess.run(["git", "init", "--quiet", str(repo)], check=True)
@@ -41,6 +48,8 @@ def prepare(work):
                 repo.rename(target)
         if git(target, "rev-parse", "HEAD") != revision:
             raise ValueError(f"Existing checkout is at a different revision: {target}")
+        if git(target, "status", "--porcelain", "--untracked-files=no"):
+            raise ValueError(f"Tracked package sources differ in {pkg['name']}")
         if git(target, "remote", "get-url", "origin").rstrip("/").removesuffix(".git") != pkg["url"].rstrip("/").removesuffix(".git"):
             raise ValueError(f"Unexpected origin for {pkg['name']}")
         if pkg["name"] == "proofwidgets" and git(target, "rev-parse", tag + "^{commit}") != revision:
@@ -50,5 +59,17 @@ def prepare(work):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--work-dir", type=Path, required=True)
-    prepare(parser.parse_args().work_dir.resolve())
+    paths = parser.add_mutually_exclusive_group(required=True)
+    paths.add_argument("--work-dir", type=Path)
+    paths.add_argument("--formal-manifest", type=Path)
+    parser.add_argument("--already-installed", action="store_true", help="require a complete existing formal package cache")
+    args = parser.parse_args()
+    if args.work_dir:
+        if args.already_installed:
+            parser.error("--already-installed requires --formal-manifest")
+        prepare(args.work_dir.resolve())
+    else:
+        manifest = args.formal_manifest.resolve()
+        if hashlib.sha256(manifest.read_bytes()).hexdigest() != "49427fc8a37dded7c6ed62308a095712c2ffdb6ba6ca4ca51f738928cb5668dc":
+            raise ValueError("Unexpected formalization manifest")
+        prepare_manifest(manifest, args.already_installed)
