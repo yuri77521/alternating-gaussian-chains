@@ -58,11 +58,27 @@ Install Git, curl, tar and, on Linux, zstd. The Windows system bsdtar can extrac
 
 On Windows, the private toolchain ZIP is extracted with system bsdtar. If Git for Windows supplies `usr/bin/tar.exe`, the driver then makes its GNU tar and supporting DLLs available to Lake in the private build workspace. This accommodates the localized-system-tar failure reported during ProofWidgets extraction. An existing complete package cache avoids that acquisition step. [Historical diagnostic](../VERIFICATION.md#windows-tar-diagnostic)
 
-`--jobs N` bounds the number of project targets per dependency-ordered Lake batch. One Lean thread is requested per process. Dependency setup and tools have their own scheduling. Use the [measured builds](PERFORMANCE.md) when sizing a run. The number is not a system-wide memory quota.
+`--jobs N` gives one Lake scheduler N worker threads and at most N project targets per dependency-ordered batch. Independent, ready modules can compile concurrently. Each project's Lean compiler receives `-j1` through a temporary copy of the pinned Lake configuration with `weakLeanArgs`; the final graph check uses the original configuration. Dependency setup has its own scheduling. Use `--jobs 1` for serial project compilation, particularly on memory-constrained machines. Larger certificate modules can use several GiB per compiler. See the [measured concurrency and memory use](PERFORMANCE.md) and [Lake's argument and trace semantics](https://github.com/leanprover/lean4/blob/7e01a1bf5c70fc6167d49c345d3bf80596e9a79b/src/lake/Lake/Config/LeanConfig.lean#L162-L176).
 
 ## Cold
 
 Start with a new x86-64 Windows or Linux environment, not a workspace with global proof caches. Transfer a fresh repository clone or the candidate's Git bundle and check out its exact commit before invoking the entry point. The reference Linux userland is Debian bookworm with the official CPython 3.12.10 image. Install Git, curl, tar, zstd and CA certificates. Record the image digest, available CPU, RAM and disk. The [observed run](REPRODUCTION-RESULTS.md) gives the exact image and machine limits.
+
+For a Linux Docker run, start in the directory containing the [verified candidate assets](RELEASE-STATUS.md#local-release-assets). The example copies just the bundle and release metadata into a new container and pins the system packages to the [tested versions](../reports/cold-driver-inputs.json). If a package has rotated out of the Debian feed, use a Debian snapshot that contains that version.
+
+~~~sh
+docker run -d --name chain-rc --cpus 3 --memory 5g --memory-swap 8g \
+  public.ecr.aws/docker/library/python@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db sleep infinity
+docker cp alternating-gaussian-chains-1.2.0-rc.1.bundle chain-rc:/candidate.bundle
+docker cp release.json chain-rc:/release.json
+docker exec chain-rc sh -ec 'apt-get update -qq && apt-get install -y --no-install-recommends \
+  git=1:2.39.5-0+deb12u3 curl=7.88.1-10+deb12u15 tar=1.34+dfsg-1.2+deb12u1 \
+  zstd=1.5.4+dfsg2-5+deb12u1 xz-utils=5.4.1-1+deb12u2 ca-certificates=20250419~deb12u2'
+docker exec chain-rc git clone /candidate.bundle /source
+docker exec -w /source chain-rc python -c 'import json,subprocess; assert subprocess.check_output(["git","rev-parse","HEAD"], text=True).strip()==json.load(open("/release.json"))["git_commit"]'
+docker exec -w /source chain-rc python -B scripts/verify.py cold --jobs 2 --work-dir /verify-cold
+docker cp chain-rc:/verify-cold/report.json ./cold-report.json
+~~~
 
 ~~~powershell
 py -3.12 -B scripts/verify.py cold --work-dir ../verify-cold --jobs 2

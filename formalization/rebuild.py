@@ -4,12 +4,15 @@ The default starts with empty project outputs. --resume continues an earlier
 local build using Lake's dependency traces and reruns the final audit.
 """
 import argparse
+from contextlib import contextmanager
 import graphlib
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
 import sys
+import tempfile
 import tomllib
 from audit import central
 
@@ -23,6 +26,22 @@ def check_toolchain(lean, lake, lake_lean):
         raise ValueError(f"Use Lean 4.28.0 commit {LEAN_COMMIT}.")
     if lake.strip() != LAKE_VERSION or lean.strip() != lake_lean.strip():
         raise ValueError("Lake or its selected Lean differs from the pinned toolchain")
+
+
+@contextmanager
+def module_scheduler(root, jobs, env):
+    """Let one Lake schedule ready targets, with one thread per project compiler."""
+    # Lake and its compiler children otherwise inherit the same thread limit.
+    # The pinned Lake excludes weakLeanArgs from artifact dependency hashes.
+    with tempfile.NamedTemporaryFile(dir=root, prefix=".project-jobs-", suffix=".toml",
+                                     delete=False, mode="w", encoding="utf-8", newline="\n") as f:
+        config = Path(f.name)
+    try:
+        config.write_text('weakLeanArgs = ["-j1"]\n' + (root / "lakefile.toml").read_text("utf-8"),
+                          encoding="utf-8", newline="\n")
+        yield ["lake", "--file=" + config.name, "--no-cache", "build"], dict(env, LEAN_NUM_THREADS=str(jobs))
+    finally:
+        config.unlink(missing_ok=True)
 
 
 def proof_text(code):
@@ -120,9 +139,10 @@ def main():
             lib = build / "lib/lean"
             order = [m for m in order if not ((lib/f"{m}.olean").is_file()
                                               and (lib/f"{m}.trace").is_file())]
-        for offset in range(0, len(order), args.batch_size):
-            group = order[offset:offset+args.batch_size]
-            run(["lake", "--no-cache", "build", *("+" + m for m in group)])
+        with module_scheduler(ROOT, args.batch_size, os.environ) as (lake, env):
+            for offset in range(0, len(order), args.batch_size):
+                group = order[offset:offset+args.batch_size]
+                subprocess.run([*lake, *("+" + m for m in group)], cwd=ROOT, check=True, env=env)
     # Lake validates the complete graph again, including its previous outputs.
     run(["lake", "--no-cache", "build"])
     for name in roots:

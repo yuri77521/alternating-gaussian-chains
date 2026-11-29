@@ -32,7 +32,7 @@ python rebuild.py
 
 `setup.py` 默认从公开上游取得固定提交的 14 个 Lean 模块、工具链文件及 Lake manifest，并从本仓库的冻结 study 源文件按 SHA-256 核对并恢复 `AlternatingMoments.lean`。已有上游完整副本时，可向 `rebuild.py` 提供 `--upstream-git PATH`。本文使用上表列出的固定版本。[输入恢复脚本](setup.py) · [原始权属记录](../THIRD-PARTY.md)
 
-`rebuild.py` 在项目自己的 `.lake/build` 为空时运行。它获取所需第三方 mathlib 缓存、核对 manifest 中每个包的 Git revision、执行默认 Lake 构建，再核对所有预期的公理报告。已准备好固定版本的第三方 `.lake/packages` 时可加 `--installed-dependencies`。脚本默认按依赖顺序每批构建两个模块，再运行同一个 Lake 默认目标。可用 `--batch-size` 调整并行批次。构建完成后可用以下命令独立复核。
+`rebuild.py` 在项目自己的 `.lake/build` 为空时运行。它获取所需第三方 mathlib 缓存、核对 manifest 中每个包的 Git revision、执行默认 Lake 构建，再核对所有预期的公理报告。已准备好固定版本的第三方 `.lake/packages` 时可加 `--installed-dependencies`。默认每批向一个 Lake 调度器提交两个模块。正数 `--batch-size N` 同时指定每批目标上限和 Lake 的调度线程数；已满足依赖的目标可并发编译，每个项目模块的 Lean 编译器使用一个线程。可用 `--batch-size 1` 串行编译。最后仍用原始配置检查默认目标。构建完成后可用以下命令独立复核。
 
 ```sh
 lake build

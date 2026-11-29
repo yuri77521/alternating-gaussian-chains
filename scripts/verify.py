@@ -168,8 +168,8 @@ class Verification:
             item["elapsed_s"] = round(time.monotonic() - start, 3)
             self.save()
 
-    def command(self, name, cmd, cwd):
-        run(cmd, cwd, self.env, self.work / (name + ".log"))
+    def command(self, name, cmd, cwd, env=None):
+        run(cmd, cwd, self.env if env is None else env, self.work / (name + ".log"))
 
     def execute(self):
         args = self.args
@@ -260,6 +260,10 @@ class Verification:
             manifest = json.loads((root / "lake-manifest.json").read_text("utf-8"))
             self.record["packages"] = {p["name"]: p["rev"] for p in manifest["packages"]}
 
+        if args.lean_smoke or args.tier != "quick":
+            self.record["project_scheduler"] = {
+                "lake_threads": args.jobs, "targets_per_batch": args.jobs, "lean_threads_per_module": 1,
+            }
         if args.lean_smoke:
             with self.stage("lean-certificate-smoke"):
                 modules = ("AlternatingMoments", "CertTree")
@@ -267,9 +271,10 @@ class Verification:
                 for m in modules:
                     imports.update(re.findall(r"^import (Mathlib[.\w]+)$", (root / (m + ".lean")).read_text("utf-8"), re.M))
                 self.command("smoke-dependencies", ["lake", "exe", "cache", "get", *sorted(imports)], root)
-                for offset in range(0, len(modules), args.jobs):
-                    batch = modules[offset:offset + args.jobs]
-                    self.command(f"smoke-build-{offset}", ["lake", "--no-cache", "build", *("+" + m for m in batch)], root)
+                with rebuild.module_scheduler(root, args.jobs, self.env) as (lake, env):
+                    for offset in range(0, len(modules), args.jobs):
+                        batch = modules[offset:offset + args.jobs]
+                        self.command(f"smoke-build-{offset}", [*lake, *("+" + m for m in batch)], root, env)
                 names = [s for s in audit.declarations((root / "Axioms.lean").read_text("utf-8"))
                          if s.startswith("AlternatingMoments.") or s in ("GaussianChains.Cert.accept_sound",
                                                                          "GaussianChains.Cert.bracket_sound")]
@@ -355,7 +360,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("tier", choices=["quick", "full", "cold"])
     p.add_argument("--work-dir", required=True, type=Path, help="new directory outside the source and caches")
-    p.add_argument("--jobs", default=2, type=int, help="maximum project modules per topological batch")
+    p.add_argument("--jobs", default=2, type=int, help="parallel Lake workers / maximum project targets per batch")
     p.add_argument("--project-cache", type=Path, help="trusted, matching, fully built formalization directory (quick)")
     p.add_argument("--lean-smoke", action="store_true", help="compile two foundational Lean modules (quick)")
     p.add_argument("--fetch-toolchain", action="store_true",
