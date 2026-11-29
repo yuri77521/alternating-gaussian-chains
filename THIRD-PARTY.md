@@ -29,3 +29,9 @@ The following packages are obtained by the reader. Their source trees, build cac
 - Tectonic 0.17.0 runs the v33 TeX bundle. TeX packages and fonts carry their own licenses. The bundle's verified identifier is in the [frozen reproduction guide](study/README.md). [Tectonic release](https://github.com/tectonic-typesetting/tectonic/releases/tag/tectonic%400.17.0)
 
 The v1.0.1 publication boundary is the original research files, the accepted document outputs and separately identified notices. Vendoring historical modules or assigning a new project license would require its own rights decision.
+
+## v1.1.0 formalization and this release candidate
+
+The six-result development has its own pinned inputs. Its setup reads fourteen Lean modules, the toolchain declaration and the Lake lockfile from upstream revision `4c92f3aea0bd43931001f12f660b43e5d3ccb628`. The project's own `AlternatingMoments` is copied from the frozen study. The project's four-site bridge imports the upstream displacement-energy theorem. The external modules and lockfile are materialized for the reader and are excluded from the public source distribution. [Setup and module list](formalization/setup.py) · [Upstream snapshot](https://github.com/xiujiang4/alternating-particle-chains/tree/4c92f3aea0bd43931001f12f660b43e5d3ccb628) · [Bridge](formalization/FourBridge.lean)
+
+For the candidate, the two upstream trees were compared with the released project source, the 17 frozen input digests were verified against Git objects, and the absence of an identified upstream redistribution grant was rechecked. No repository-wide license has been chosen for the project's material. The rights report records the search scope, the shared build configuration, and the decisions needed before public archiving. [Rights and archive audit](docs/RIGHTS-AND-ARCHIVING.md)

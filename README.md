@@ -1,38 +1,36 @@
 # Alternating Gaussian chains
 
-**Research coordination: yuri77521**<br>
-**AI research: OpenAI Codex (GPT-6.2 Astra)**<br>
-Independent Research Project
+**v1.2.0-rc.1 · Citation & Reproducibility Release**
 
-[English paper (PDF)](study/paper-en.pdf) · [繁體中文論文 (PDF)](study/paper-zh.pdf) · [Theorem and evidence index](study/EVIDENCE.md) · [v1.0.1 release notes](RELEASE-NOTES.md)
+Place an even number of alternating positive and negative charges on a circle, repeat the cell periodically, and require every neighbouring gap to be at least $h$. Which configurations minimize the Gaussian interaction energy? Varying the gap floor can change the shape of the minimizing cell even with the period, particle count and interaction width fixed.
 
-This study asks which configurations minimize the energy of a periodic one-dimensional chain of alternating charges when every gap has a positive lower bound. For a fixed even particle count, explicit width and small-gap conditions force two packed odd clusters with antipodal midpoints. For six particles, all minimizers are classified for every feasible positive floor throughout the normalized width strip $7.99\le s\le9$. At the separate pair $(s,h)=(22,1/1000)$, the minimizing geometry is one packed triple plus three singletons.
+[English paper](paper/paper-en.pdf) · [繁體中文論文](paper/paper-zh.pdf) · [Theorem index](docs/THEOREM-INDEX.md) · [Candidate status](docs/RELEASE-STATUS.md)
 
-繁體中文論文與英文版使用相同的定理、公式及圖表編號。六粒子的全域結論結合解析證明與嚴格區間證書。v1.0.1 發布時隨附的 Lean 檔案檢查兩項一般奇數簇矩恆等式及兩項三粒子方差與間隙導數聲明。原有的四粒子形式化與其來源另列於文獻及證據索引。
+## Results and limits
 
-## Lean proofs of the six results
+| Paper result | What is proved |
+|---|---|
+| Theorem 1 | Under an explicit width and small-floor condition, all minimizers consist of two packed odd clusters with antipodal midpoints. Under the same width condition, the two-particle conclusion holds for every feasible gap floor. |
+| Corollary 2 | An exact series gives the minimum in the locking regime, together with the fourth-order small-floor expansion. |
+| Theorem 3 | On the closed face consisting of two packed triples, the two transition thresholds determine every minimizing displacement for $0<q\le17/50$. |
+| Proposition 4 | At $s=8$, the centered six-particle configuration changes local stability at the first threshold. Two branches emerge with explicit asymptotic laws. |
+| Theorem 5 | For **six particles**, every global minimizer is classified for $7.99\le s\le9$ and $0<h\le1/6$. The proof of the phase-width derivative bound covers $8\le s\le9$. |
+| Theorem 6 | At **one parameter pair**, $(s,h)=(22,1/1000)$, all minimizers consist of one packed triple and three singletons. The root determining the gaps and the minimum energy have rigorous enclosures. |
 
-The post-release Lean 4 development verifies all six numbered results of v1.0.1. It starts from the ordered energy per particle, recovers the four-site model, and checks the continuous-domain certificates for the six-site classifications. The 62 audited declarations each report `propext`, `Classical.choice` and `Quot.sound`. [Theorems and hypotheses](formalization/RESULTS.md) · [Build and review guide](formalization/README.md) · [Axiom transcript](formalization/AXIOMS.txt)
+Here $h$ is measured in periods, $s=\alpha L^2$ and $q=\exp(-\pi^2/s)$. The original contributions include exact positive-floor locking and the six-site global classifications. Prior work supplies the model, a four-site counterexample, collision results and trial configurations. Priority comparisons refer to the sources documented in the paper. [Sources and attribution](study/SOURCES.md) · [Current literature audit](docs/LITERATURE-AUDIT.md)
 
-發布後的形式化涵蓋六項編號結果。定理 5 在整個寬度條帶分類全部可行六粒子構型的極小者。定理 6 的分類與數值包圍只適用於 $(s,h)=(22,1/1000)$。[定理 5](formalization/StripTheorem.lean) · [定理 6](formalization/Point22Theorem.lean)
+Open questions include the sharp endpoint of general locking and the phase region surrounding the width-22 example. At $h=1/1000$, the onset of strict defeat of the packed face between the studied regimes and coexistence at that boundary remain unresolved. [Discussion in the paper](paper/paper-en.pdf)
 
-## Read and reproduce
+## Verify a result
 
-The [study directory](study/) contains the 73 files of the frozen v1.0.1 research package. Its [manifest](study/SHA256SUMS.txt) covers the paper sources, PDFs, executable proof notes, interval programs, formal statements and reference logs. The [revision record](study/REVISION.txt) identifies the historical manuscript snapshot. The public Git tag identifies this independently initialized distribution.
-
-With CPython 3.12, Git, elan, Lean 4.28.0 and Tectonic 0.17.0 installed, run from the repository root with a new sibling working directory:
+Start from a checkout of the candidate and use CPython 3.12.10. The default quick command checks the versioned proof sources and reruns selected numerical certificates using Python. For a live Lean check, use the quick Lean mode described in the guide. Each run writes its report to a new directory. The guide lists the exact inputs for the full Lean rebuild and the isolated cold run, including how to choose parallelism. Check the recorded outcomes before citing a reproduction. [Reproduction guide](docs/REPRODUCTION.md) · [Observed runs](docs/REPRODUCTION-RESULTS.md) · [Performance](docs/PERFORMANCE.md)
 
 ```sh
-python -m venv .venv
-# Activate the environment, or invoke its Python directly.
-python -m pip install -r study/figure-requirements.txt
-python -B study/reproduce.py all --work-dir ../chain-replay
+python -B scripts/verify.py quick --work-dir ../chain-quick
 ```
 
-The driver downloads 17 hash-checked source/build files from the public upstream, including all 12 baseline Lean modules, then resolves the nine pinned Lake packages. The four odd-cluster statements are in [AlternatingMoments.lean](study/research/exact-clusters/AlternatingMoments.lean). Both language editions use pinned Noto fonts and the Tectonic v33 typesetting bundle. The complete run writes checks, figures, documents and Lean output to the work directory. For just the numerical certificates use `numeric` in place of `all`; this part needs only Python's standard library and the downloadable historical source inputs.
+The six existing results have Lean declarations in v1.1.0. The formal audit maps each paper statement to the proof that reaches it. The reviewer guide traces a continuous six-site claim from the physical model through the finite checks. The original v1.0.1 paper, scripts and log files are preserved in [the frozen study](study/). [Reviewer guide](docs/REVIEWER-GUIDE.md) · [Formal audit](docs/FORMAL-AUDIT.md) · [Trust audit](docs/TRUST-AUDIT.md)
 
-See the [reproduction guide](study/README.md), [standalone verification](VERIFICATION.md), [frozen reproduction report](study/Reproduction.md) and [point-by-point referee response](study/Response-to-Reviewer.md). The [sources](study/SOURCES.md) identify the earlier collision results, four-site work, and the separate scope of the new six-site classifications. The [rights and dependency notes](THIRD-PARTY.md) describe the distribution boundary.
+## Cite
 
-## Citation and research roles
-
-Use [CITATION.cff](CITATION.cff) for the versioned citation and the [contribution statement](AI-CONTRIBUTIONS.md) for research roles and verification scope. The papers are research manuscripts.
+Use the candidate version and its exact commit when referring to these manuscripts or the reproduction software. For a theorem, include its number and the declaration permalink from the index. The project credits yuri77521 for research coordination and OpenAI Codex for AI research. The provenance record describes the extent of human review and the decisions needed before a DOI deposit. [Citation guide](docs/CITATION.md) · [BibTeX](CITATION.bib) · [CFF](CITATION.cff) · [Research roles](AI-CONTRIBUTIONS.md) · [Rights and archiving](docs/RIGHTS-AND-ARCHIVING.md)

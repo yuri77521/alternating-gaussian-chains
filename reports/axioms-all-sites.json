@@ -1,0 +1,2968 @@
+{
+  "scope": "warm-project-objects",
+  "source_commit": "05f75bce036b3b399c4b6df8eadaabfbe52ff6b5",
+  "toolchain_commit": "7e01a1bf5c70fc6167d49c345d3bf80596e9a79b",
+  "toolchain": "Lean 4.28.0 x86_64-w64-windows-gnu",
+  "lake_manifest_sha256": "49427fc8a37dded7c6ed62308a095712c2ffdb6ba6ca4ca51f738928cb5668dc",
+  "checked_package_revisions": {
+    "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+    "plausible": "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "importGraph": "85b59af46828c029a9168f2f9c35119bd0721e6e",
+    "proofwidgets": "be3b2e63b1bbf496c478cef98b86972a37c1417d",
+    "aesop": "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1",
+    "Qq": "b8f98e9087e02c8553945a2c5abf07cec8e798c3",
+    "batteries": "495c008c3e3f4fb4256ff5582ddb3abf3198026f",
+    "Cli": "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+  },
+  "checked_root_count": 1141,
+  "tracked_proof_blobs_checked": 1126,
+  "restored_inputs_checked": 15,
+  "upstream_source_commit": "4c92f3aea0bd43931001f12f660b43e5d3ccb628",
+  "historical_study_commit": "9a1909592c7131c12ddc176fbe153e442fbe0362",
+  "materialized_sources_inventory_sha256": "5612789b7a71dd769b11a8cdd49cdf996d14c55e55a5f27fbac0b61a567706ac",
+  "project_roots_with_cached_olean_and_trace": 1141,
+  "recompiled_project_modules": 0,
+  "source_screen": {
+    "pattern_without_proof_activity": "(?<![\\w.])(?:sorry|admit|sorryAx|native_decide|axiom|constant|constants|unsafe|partial|extern|implemented_by|csimp|run_tac|run_cmd|ofReduceBool|ofReduceNat|Lean\\.ofReduceBool|Lean\\.ofReduceNat|unsafeCast|trustCompiler|skipKernelTC|elab|elab_rules|macro|macro_rules|syntax|opaque|initialize|builtin_initialize|#eval|#reduce)\\b|(?<!#print )\\baxioms\\b",
+    "method": "UTF-8, nested comments, strings and line comments stripped by rebuild.proof_text",
+    "flagged_occurrences": 0,
+    "proof_activity_counts": {
+      "classical": 20,
+      "noncomputable": 220,
+      "decide": 13940,
+      "decide +kernel": 225017
+    },
+    "set_option_occurrences": {
+      "set_option maxRecDepth": 833,
+      "set_option maxHeartbeats": 822,
+      "set_option Elab.async": 728,
+      "set_option exponentiation.threshold": 1
+    }
+  },
+  "schema": 1,
+  "date_local": "2026-11-30",
+  "status": "passed",
+  "public_query_exit_code": 0,
+  "public_declarations": 62,
+  "public_transcript_sha256": "e4bf47d1d7b51aa516f29a8f2a6d0eb950bfea7431f8c139e86744fdf931b0dd",
+  "all_sites_exit_code": 0,
+  "all_sites_wall_seconds": 482.79,
+  "query_driver_sha256": "85e627c5fbc7fce95ec431d8ca818d742ce91f4b963682bdfe0781e84079a5e4",
+  "query_site_count": 264,
+  "query_module_count": 113,
+  "distinct_declarations": 223,
+  "query_set_counts": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sites": 253
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sites": 6
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "sites": 5
+    }
+  ],
+  "sites": [
+    {
+      "module": "AlternatingMoments",
+      "line": 84,
+      "source_name": "firstMoment",
+      "declaration": "AlternatingMoments.firstMoment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "AlternatingMoments",
+      "line": 85,
+      "source_name": "secondMoment",
+      "declaration": "AlternatingMoments.secondMoment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "AlternatingMoments",
+      "line": 86,
+      "source_name": "tripleVariance_eq",
+      "declaration": "AlternatingMoments.tripleVariance_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "AlternatingMoments",
+      "line": 87,
+      "source_name": "triple_gap_derivatives",
+      "declaration": "AlternatingMoments.triple_gap_derivatives",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ArithmeticBounds",
+      "line": 48,
+      "source_name": "weight_bounds",
+      "declaration": "AlternatingChain.weight_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ArithmeticBounds",
+      "line": 49,
+      "source_name": "headPoly_lower",
+      "declaration": "AlternatingChain.headPoly_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ArithmeticBounds",
+      "line": 50,
+      "source_name": "weight_pow81",
+      "declaration": "AlternatingChain.weight_pow81",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ArithmeticBounds",
+      "line": 51,
+      "source_name": "weight_pow19",
+      "declaration": "AlternatingChain.weight_pow19",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 36,
+      "source_name": "GaussianChains.physicalEnergy_eq_imageEnergy",
+      "declaration": "GaussianChains.physicalEnergy_eq_imageEnergy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 37,
+      "source_name": "GaussianChains.ordered_images_hasSum",
+      "declaration": "GaussianChains.ordered_images_hasSum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 38,
+      "source_name": "GaussianChains.imageEnergy_fourier",
+      "declaration": "GaussianChains.imageEnergy_fourier",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 39,
+      "source_name": "GaussianChains.physicalEnergy_fourier",
+      "declaration": "GaussianChains.physicalEnergy_fourier",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 40,
+      "source_name": "GaussianChains.imageEnergy_eq_pairScore",
+      "declaration": "GaussianChains.imageEnergy_eq_pairScore",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 41,
+      "source_name": "GaussianChains.physicalEnergy_four_eq_cellEnergyAt",
+      "declaration": "GaussianChains.physicalEnergy_four_eq_cellEnergyAt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 42,
+      "source_name": "GaussianChains.imageEnergy_four_eq_cellEnergyAt",
+      "declaration": "GaussianChains.imageEnergy_four_eq_cellEnergyAt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 43,
+      "source_name": "GaussianChains.imageEnergy_four_quarter",
+      "declaration": "GaussianChains.imageEnergy_four_quarter",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 44,
+      "source_name": "GaussianChains.imageEnergy_four_displacement_lt",
+      "declaration": "GaussianChains.imageEnergy_four_displacement_lt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 45,
+      "source_name": "GaussianChains.sum_gap",
+      "declaration": "GaussianChains.sum_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 46,
+      "source_name": "GaussianChains.exists_minimumEnergy",
+      "declaration": "GaussianChains.exists_minimumEnergy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 47,
+      "source_name": "GaussianChains.closure_strictGapSimplex",
+      "declaration": "GaussianChains.closure_strictGapSimplex",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 48,
+      "source_name": "GaussianChains.widthR_gaussian_lt_two_thirds",
+      "declaration": "GaussianChains.widthR_gaussian_lt_two_thirds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 49,
+      "source_name": "GaussianChains.two_site_classification",
+      "declaration": "GaussianChains.two_site_classification",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 50,
+      "source_name": "GaussianChains.ClusterSeries.imageEnergy_packedSites_fourth",
+      "declaration": "GaussianChains.ClusterSeries.imageEnergy_packedSites_fourth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 51,
+      "source_name": "GaussianChains.PackedFace.imageEnergy_difference",
+      "declaration": "GaussianChains.PackedFace.imageEnergy_difference",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 52,
+      "source_name": "GaussianChains.Cert.accept_sound",
+      "declaration": "GaussianChains.Cert.accept_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 53,
+      "source_name": "GaussianChains.Cert.bracket_sound",
+      "declaration": "GaussianChains.Cert.bracket_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 54,
+      "source_name": "GaussianChains.Cert.Interval.roundOut_mem",
+      "declaration": "GaussianChains.Cert.Interval.roundOut_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 55,
+      "source_name": "GaussianChains.Certificate.interpolation_enclosure",
+      "declaration": "GaussianChains.Certificate.interpolation_enclosure",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 56,
+      "source_name": "GaussianChains.Point22.actual_word_unique",
+      "declaration": "GaussianChains.Point22.actual_word_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 57,
+      "source_name": "GaussianChains.PackedFace.theorem_three",
+      "declaration": "GaussianChains.PackedFace.theorem_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 58,
+      "source_name": "GaussianChains.PackedFace.closed_face_all_nomes",
+      "declaration": "GaussianChains.PackedFace.closed_face_all_nomes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 59,
+      "source_name": "GaussianChains.widthR_lt_two_thirds",
+      "declaration": "GaussianChains.widthR_lt_two_thirds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 60,
+      "source_name": "GaussianChains.Root22.paper_force_root_enclosed",
+      "declaration": "GaussianChains.Root22.paper_force_root_enclosed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 61,
+      "source_name": "GaussianChains.Root22.mutated_bracket_rejected",
+      "declaration": "GaussianChains.Root22.mutated_bracket_rejected",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 62,
+      "source_name": "GaussianChains.Root22.reflection_root_unique_simple",
+      "declaration": "GaussianChains.Root22.reflection_root_unique_simple",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 63,
+      "source_name": "GaussianChains.Root22.paper_force_unique_simple",
+      "declaration": "GaussianChains.Root22.paper_force_unique_simple",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 64,
+      "source_name": "GaussianChains.Root22.reflection_physical_energy_enclosed",
+      "declaration": "GaussianChains.Root22.reflection_physical_energy_enclosed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 65,
+      "source_name": "GaussianChains.Cert.AtlasExample.extracted_leaf_excludes",
+      "declaration": "GaussianChains.Cert.AtlasExample.extracted_leaf_excludes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 66,
+      "source_name": "GaussianChains.Cert.AtlasExample.missing_child_rejected",
+      "declaration": "GaussianChains.Cert.AtlasExample.missing_child_rejected",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 67,
+      "source_name": "GaussianChains.six_collision_two_pairs",
+      "declaration": "GaussianChains.six_collision_two_pairs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 68,
+      "source_name": "GaussianChains.PhaseStrip.table2_critical_floors",
+      "declaration": "GaussianChains.PhaseStrip.table2_critical_floors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 69,
+      "source_name": "GaussianChains.exact_cluster_locking",
+      "declaration": "GaussianChains.exact_cluster_locking",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 70,
+      "source_name": "GaussianChains.cluster_ground_state_orbits",
+      "declaration": "GaussianChains.cluster_ground_state_orbits",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 71,
+      "source_name": "GaussianChains.corollary_two_exact",
+      "declaration": "GaussianChains.corollary_two_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 72,
+      "source_name": "GaussianChains.corollary_two_fourth",
+      "declaration": "GaussianChains.corollary_two_fourth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 73,
+      "source_name": "GaussianChains.corollary_two_pair_polynomial",
+      "declaration": "GaussianChains.corollary_two_pair_polynomial",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 74,
+      "source_name": "GaussianChains.cluster_ground_state_representatives",
+      "declaration": "GaussianChains.cluster_ground_state_representatives",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 75,
+      "source_name": "GaussianChains.proposition4",
+      "declaration": "GaussianChains.proposition4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 76,
+      "source_name": "GaussianChains.PhaseStrip.phaseWidth_deriv_bounds",
+      "declaration": "GaussianChains.PhaseStrip.phaseWidth_deriv_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 77,
+      "source_name": "GaussianChains.Strip.small_floor_reduction",
+      "declaration": "GaussianChains.Strip.small_floor_reduction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 78,
+      "source_name": "GaussianChains.product_tsum_fourier",
+      "declaration": "GaussianChains.product_tsum_fourier",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 79,
+      "source_name": "GaussianChains.physical_groundState_iff",
+      "declaration": "GaussianChains.physical_groundState_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 80,
+      "source_name": "GaussianChains.Root22.physical_trial_beats_whole_face",
+      "declaration": "GaussianChains.Root22.physical_trial_beats_whole_face",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 81,
+      "source_name": "GaussianChains.Root22.nearX_no_ground_state",
+      "declaration": "GaussianChains.Root22.nearX_no_ground_state",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 82,
+      "source_name": "GaussianChains.Root22.removed_child_contains_feasible",
+      "declaration": "GaussianChains.Root22.removed_child_contains_feasible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 83,
+      "source_name": "GaussianChains.Strip.dimerBox_energy_exclusion",
+      "declaration": "GaussianChains.Strip.dimerBox_energy_exclusion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 84,
+      "source_name": "GaussianChains.Point22.unique_captured_minimum",
+      "declaration": "GaussianChains.Point22.unique_captured_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 85,
+      "source_name": "GaussianChains.Point22.Interior.all_slack_excluded",
+      "declaration": "GaussianChains.Point22.Interior.all_slack_excluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 86,
+      "source_name": "AlternatingMoments.firstMoment",
+      "declaration": "AlternatingMoments.firstMoment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 87,
+      "source_name": "AlternatingMoments.secondMoment",
+      "declaration": "AlternatingMoments.secondMoment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 88,
+      "source_name": "AlternatingMoments.tripleVariance_eq",
+      "declaration": "AlternatingMoments.tripleVariance_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 89,
+      "source_name": "AlternatingMoments.triple_gap_derivatives",
+      "declaration": "AlternatingMoments.triple_gap_derivatives",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 90,
+      "source_name": "GaussianChains.Strip.theorem_five",
+      "declaration": "GaussianChains.Strip.theorem_five",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 91,
+      "source_name": "GaussianChains.Point22.theorem6",
+      "declaration": "GaussianChains.Point22.theorem6",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 92,
+      "source_name": "GaussianChains.Band.rowExcluded",
+      "declaration": "GaussianChains.Band.rowExcluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 93,
+      "source_name": "GaussianChains.Point22.Atlas.atlas_localizes",
+      "declaration": "GaussianChains.Point22.Atlas.atlas_localizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 94,
+      "source_name": "GaussianChains.Point22.Atlas.physical_localize_all_words",
+      "declaration": "GaussianChains.Point22.Atlas.physical_localize_all_words",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 95,
+      "source_name": "GaussianChains.Band.Fast.first_row_excluded",
+      "declaration": "GaussianChains.Band.Fast.first_row_excluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 96,
+      "source_name": "GaussianChains.Band.Fast.first_row_missing_branch",
+      "declaration": "GaussianChains.Band.Fast.first_row_missing_branch",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Axioms",
+      "line": 97,
+      "source_name": "GaussianChains.kernel_fourier_derivatives_uniform",
+      "declaration": "GaussianChains.kernel_fourier_derivatives_uniform",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandContractWitness",
+      "line": 142,
+      "source_name": "checkChamber_sound",
+      "declaration": "GaussianChains.Band.checkChamber_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandGlobal",
+      "line": 204,
+      "source_name": "rowExcluded_of_tree",
+      "declaration": "GaussianChains.Band.rowExcluded_of_tree",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandGlobal",
+      "line": 205,
+      "source_name": "packed_of_leaf_checker",
+      "declaration": "GaussianChains.Band.packed_of_leaf_checker",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandLocalProof",
+      "line": 100,
+      "source_name": "nodeSafe_leaf",
+      "declaration": "GaussianChains.Band.nodeSafe_leaf",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandLocalProof",
+      "line": 101,
+      "source_name": "nodeSafe_split",
+      "declaration": "GaussianChains.Band.nodeSafe_split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandLocalProof",
+      "line": 102,
+      "source_name": "rowExcluded_of_nodeSafe",
+      "declaration": "GaussianChains.Band.rowExcluded_of_nodeSafe",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandPhysical",
+      "line": 157,
+      "source_name": "groundState_stationary",
+      "declaration": "GaussianChains.Band.groundState_stationary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandPhysicalSchedule",
+      "line": 45,
+      "source_name": "full_domain_from_scheduled_packets",
+      "declaration": "GaussianChains.Band.full_domain_from_scheduled_packets",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandRowsDecided",
+      "line": 128,
+      "source_name": "allExcluded",
+      "declaration": "GaussianChains.Band.Material.allExcluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandRowsVerified",
+      "line": 11,
+      "source_name": "rowExcluded",
+      "declaration": "GaussianChains.Band.rowExcluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandSlabLowerChecked",
+      "line": 113,
+      "source_name": "lowerChecked",
+      "declaration": "GaussianChains.Band.Material.lowerChecked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandSlabNarrowChecked",
+      "line": 43,
+      "source_name": "narrowChecked",
+      "declaration": "GaussianChains.Band.Material.narrowChecked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandSlabUpperChecked",
+      "line": 113,
+      "source_name": "upperChecked",
+      "declaration": "GaussianChains.Band.Material.upperChecked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandTaylor",
+      "line": 33,
+      "source_name": "valueTest_sound",
+      "declaration": "GaussianChains.Band.valueTest_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandTaylorCache",
+      "line": 34,
+      "source_name": "cached_valueTest_sound",
+      "declaration": "GaussianChains.Band.cached_valueTest_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandTaylorFloor",
+      "line": 101,
+      "source_name": "centerRadius_sound",
+      "declaration": "GaussianChains.Band.centerRadius_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheCertified",
+      "line": 17,
+      "source_name": "certifiedPacketCache",
+      "declaration": "GaussianChains.Band.Fast.certifiedPacketCache",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheFirstPhysical",
+      "line": 25,
+      "source_name": "first_row_excluded",
+      "declaration": "GaussianChains.Band.Fast.first_row_excluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheFirstPhysical",
+      "line": 26,
+      "source_name": "first_row_missing_branch",
+      "declaration": "GaussianChains.Band.Fast.first_row_missing_branch",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheFirstRow",
+      "line": 27,
+      "source_name": "first_row_checked",
+      "declaration": "GaussianChains.Band.Fast.first_row_checked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheOracleSound",
+      "line": 100,
+      "source_name": "checkRow_sound",
+      "declaration": "GaussianChains.Band.Fast.checkRow_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheProof0",
+      "line": 29,
+      "source_name": "checkedAnchor0",
+      "declaration": "GaussianChains.Band.Fast.checkedAnchor0",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheProof1",
+      "line": 29,
+      "source_name": "checkedAnchor1",
+      "declaration": "GaussianChains.Band.Fast.checkedAnchor1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheProof2",
+      "line": 29,
+      "source_name": "checkedAnchor2",
+      "declaration": "GaussianChains.Band.Fast.checkedAnchor2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheRange",
+      "line": 202,
+      "source_name": "rangeHull_eq_range",
+      "declaration": "GaussianChains.Band.Fast.rangeHull_eq_range",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheRange",
+      "line": 203,
+      "source_name": "range_sound",
+      "declaration": "GaussianChains.Band.Fast.range_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheRange",
+      "line": 204,
+      "source_name": "range_attained",
+      "declaration": "GaussianChains.Band.Fast.range_attained",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheRange",
+      "line": 205,
+      "source_name": "rangeHull_eq_of_extrema",
+      "declaration": "GaussianChains.Band.Fast.rangeHull_eq_of_extrema",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheRows",
+      "line": 122,
+      "source_name": "row_eq_gridNode",
+      "declaration": "GaussianChains.Band.Fixed.row_eq_gridNode",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheRows",
+      "line": 123,
+      "source_name": "row_iterates_eq_gridNode",
+      "declaration": "GaussianChains.Band.Fixed.row_iterates_eq_gridNode",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BandVerifiedCacheSeeds",
+      "line": 59,
+      "source_name": "iterate_eq",
+      "declaration": "GaussianChains.Band.Fixed.iterate_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BifurcationMinimizers",
+      "line": 245,
+      "source_name": "GaussianChains.Bifurcation.width_eight_nearby_minimizers",
+      "declaration": "GaussianChains.Bifurcation.width_eight_nearby_minimizers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BifurcationMinimizers",
+      "line": 246,
+      "source_name": "GaussianChains.Bifurcation.chart_localMin_iff_physical",
+      "declaration": "GaussianChains.Bifurcation.chart_localMin_iff_physical",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "BifurcationProposition",
+      "line": 56,
+      "source_name": "proposition4",
+      "declaration": "GaussianChains.proposition4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRoot",
+      "line": 122,
+      "source_name": "reflection_root_enclosed",
+      "declaration": "GaussianChains.Root22.reflection_root_enclosed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRoot",
+      "line": 123,
+      "source_name": "paper_force_root_enclosed",
+      "declaration": "GaussianChains.Root22.paper_force_root_enclosed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRoot",
+      "line": 124,
+      "source_name": "wrong_upper_sign_rejected",
+      "declaration": "GaussianChains.Root22.wrong_upper_sign_rejected",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRoot",
+      "line": 125,
+      "source_name": "mutated_bracket_rejected",
+      "declaration": "GaussianChains.Root22.mutated_bracket_rejected",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootFace",
+      "line": 133,
+      "source_name": "witness_beats_whole_face",
+      "declaration": "GaussianChains.Root22.witness_beats_whole_face",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootFace",
+      "line": 134,
+      "source_name": "physical_trial_beats_whole_face",
+      "declaration": "GaussianChains.Root22.physical_trial_beats_whole_face",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootSimple",
+      "line": 72,
+      "source_name": "reflection_root_unique_simple",
+      "declaration": "GaussianChains.Root22.reflection_root_unique_simple",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootSimple",
+      "line": 73,
+      "source_name": "paper_force_unique_simple",
+      "declaration": "GaussianChains.Root22.paper_force_unique_simple",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootValue",
+      "line": 109,
+      "source_name": "reflection_energy_enclosed",
+      "declaration": "GaussianChains.Root22.reflection_energy_enclosed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootValue",
+      "line": 110,
+      "source_name": "reflection_physical_energy_enclosed",
+      "declaration": "GaussianChains.Root22.reflection_physical_energy_enclosed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootWitness",
+      "line": 138,
+      "source_name": "witnessX_minus_Z",
+      "declaration": "GaussianChains.Root22.witnessX_minus_Z",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootWitness",
+      "line": 139,
+      "source_name": "witnessX_minus_reflection",
+      "declaration": "GaussianChains.Root22.witnessX_minus_reflection",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootWitness",
+      "line": 140,
+      "source_name": "nearX_excluded",
+      "declaration": "GaussianChains.Root22.nearX_excluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootWitness",
+      "line": 141,
+      "source_name": "nearX_no_ground_state",
+      "declaration": "GaussianChains.Root22.nearX_no_ground_state",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootWitnessData",
+      "line": 55,
+      "source_name": "nearX_split_accepted",
+      "declaration": "GaussianChains.Root22.nearX_split_accepted",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertRootWitnessData",
+      "line": 56,
+      "source_name": "nearX_missing_child_rejected",
+      "declaration": "GaussianChains.Root22.nearX_missing_child_rejected",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeAtlasExample",
+      "line": 78,
+      "source_name": "extracted_leaf_excludes",
+      "declaration": "GaussianChains.Cert.AtlasExample.extracted_leaf_excludes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeAtlasExample",
+      "line": 79,
+      "source_name": "missing_child_rejected",
+      "declaration": "GaussianChains.Cert.AtlasExample.missing_child_rejected",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeGrid",
+      "line": 122,
+      "source_name": "gridNode_sound",
+      "declaration": "GaussianChains.Cert.Tables.gridNode_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeGrid",
+      "line": 123,
+      "source_name": "gridNode_strip_sound",
+      "declaration": "GaussianChains.Cert.Tables.gridNode_strip_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeGrid",
+      "line": 124,
+      "source_name": "gridNode_point_sound",
+      "declaration": "GaussianChains.Cert.Tables.gridNode_point_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeGridCache",
+      "line": 105,
+      "source_name": "gridTable_strip_sound",
+      "declaration": "GaussianChains.Cert.Tables.gridTable_strip_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeGridCache",
+      "line": 106,
+      "source_name": "gridTable_point_sound",
+      "declaration": "GaussianChains.Cert.Tables.gridTable_point_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeGridCache",
+      "line": 108,
+      "source_name": "gridTable_eq",
+      "declaration": "GaussianChains.Cert.Tables.gridTable_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeStripCache",
+      "line": 132,
+      "source_name": "cachedStripRange_sound",
+      "declaration": "GaussianChains.Cert.Tables.cachedStripRange_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeStripCache",
+      "line": 133,
+      "source_name": "cachedStripTaylor_sound",
+      "declaration": "GaussianChains.Cert.Tables.cachedStripTaylor_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeTails",
+      "line": 265,
+      "source_name": "kernel_table_enclosure",
+      "declaration": "GaussianChains.ImageBounds.kernel_table_enclosure",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeTails",
+      "line": 266,
+      "source_name": "seven_image_error",
+      "declaration": "GaussianChains.ImageBounds.seven_image_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeTails",
+      "line": 267,
+      "source_name": "enclose_seven",
+      "declaration": "GaussianChains.ImageBounds.enclose_seven",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CertTreeTails",
+      "line": 268,
+      "source_name": "kernel_secondDeriv",
+      "declaration": "GaussianChains.ImageBounds.kernel_secondDeriv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ChainFourier",
+      "line": 118,
+      "source_name": "imageEnergy_fourier",
+      "declaration": "GaussianChains.imageEnergy_fourier",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ChainFourier",
+      "line": 119,
+      "source_name": "physicalEnergy_fourier",
+      "declaration": "GaussianChains.physicalEnergy_fourier",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ChainUniform",
+      "line": 117,
+      "source_name": "spatialFourierTerm_hasSum",
+      "declaration": "GaussianChains.spatialFourierTerm_hasSum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ChainUniform",
+      "line": 118,
+      "source_name": "kernel_fourier_derivatives_uniform",
+      "declaration": "GaussianChains.kernel_fourier_derivatives_uniform",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersContactFeasible",
+      "line": 101,
+      "source_name": "groundState_left_gap_tight",
+      "declaration": "GaussianChains.Clusters.groundState_left_gap_tight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersContactFeasible",
+      "line": 102,
+      "source_name": "groundState_right_gap_tight",
+      "declaration": "GaussianChains.Clusters.groundState_right_gap_tight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersContactPacked",
+      "line": 62,
+      "source_name": "groundState_tight_blocks_are_antipodal",
+      "declaration": "GaussianChains.Clusters.groundState_tight_blocks_are_antipodal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesCandidate",
+      "line": 112,
+      "source_name": "imageEnergy_packedSites_fourth",
+      "declaration": "GaussianChains.ClusterSeries.imageEnergy_packedSites_fourth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesCandidate",
+      "line": 113,
+      "source_name": "minimumEnergy_eq_of_packed_groundState",
+      "declaration": "GaussianChains.ClusterSeries.minimumEnergy_eq_of_packed_groundState",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesCandidate",
+      "line": 114,
+      "source_name": "minimumEnergy_fourth_of_packed_groundState",
+      "declaration": "GaussianChains.ClusterSeries.minimumEnergy_fourth_of_packed_groundState",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesDipole",
+      "line": 66,
+      "source_name": "packedEnergy_fourth_dipole",
+      "declaration": "GaussianChains.ClusterSeries.packedEnergy_fourth_dipole",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesEnergy",
+      "line": 74,
+      "source_name": "structureFactor_packed",
+      "declaration": "GaussianChains.ClusterSeries.structureFactor_packed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesEnergy",
+      "line": 75,
+      "source_name": "imageEnergy_packedSites",
+      "declaration": "GaussianChains.ClusterSeries.imageEnergy_packedSites",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesEnergy",
+      "line": 76,
+      "source_name": "physicalEnergy_packedSites",
+      "declaration": "GaussianChains.ClusterSeries.physicalEnergy_packedSites",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesOrbitsPacked",
+      "line": 83,
+      "source_name": "packed_sites_orbits_iff",
+      "declaration": "GaussianChains.ClusterSeries.packed_sites_orbits_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesOrbitsSwap",
+      "line": 181,
+      "source_name": "balancedPacked_is_recut",
+      "declaration": "GaussianChains.ClusterSeries.balancedPacked_is_recut",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesOrbitsSwap",
+      "line": 182,
+      "source_name": "balancedPacked_pair_orbits",
+      "declaration": "GaussianChains.ClusterSeries.balancedPacked_pair_orbits",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesOrbitsSwap",
+      "line": 183,
+      "source_name": "balancedPacked_representatives",
+      "declaration": "GaussianChains.ClusterSeries.balancedPacked_representatives",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesTheorems",
+      "line": 50,
+      "source_name": "corollary_two_exact",
+      "declaration": "GaussianChains.corollary_two_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesTheorems",
+      "line": 51,
+      "source_name": "corollary_two_fourth",
+      "declaration": "GaussianChains.corollary_two_fourth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesTheorems",
+      "line": 61,
+      "source_name": "corollary_two_pair_polynomial",
+      "declaration": "GaussianChains.corollary_two_pair_polynomial",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClusterSeriesTwo",
+      "line": 30,
+      "source_name": "minimumEnergy_two_fourier",
+      "declaration": "GaussianChains.ClusterSeries.minimumEnergy_two_fourier",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersLocalizationEnergy",
+      "line": 73,
+      "source_name": "normalized_energy_deficit",
+      "declaration": "GaussianChains.Localization.normalized_energy_deficit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersLocalizationModes",
+      "line": 238,
+      "source_name": "arc_semicircle_deficit",
+      "declaration": "GaussianChains.Localization.arc_semicircle_deficit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersLocalizationPhysical",
+      "line": 46,
+      "source_name": "physical_energy_semicircle_deficit",
+      "declaration": "GaussianChains.Localization.physical_energy_semicircle_deficit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersLocalizationPhysical",
+      "line": 47,
+      "source_name": "groundState_first_mode_cost_le",
+      "declaration": "GaussianChains.Localization.groundState_first_mode_cost_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersLocalizationSharp",
+      "line": 137,
+      "source_name": "sharp_discrepancy_cost",
+      "declaration": "GaussianChains.Localization.sharp_discrepancy_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersLocalizationSharp",
+      "line": 138,
+      "source_name": "semicircle_symmDiff_cost",
+      "declaration": "GaussianChains.Localization.semicircle_symmDiff_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersLocalizedCut",
+      "line": 47,
+      "source_name": "groundState_localized_cut",
+      "declaration": "GaussianChains.Clusters.groundState_localized_cut",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersLock",
+      "line": 74,
+      "source_name": "exact_cluster_locking",
+      "declaration": "GaussianChains.exact_cluster_locking",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersLock",
+      "line": 75,
+      "source_name": "cluster_ground_state_orbits",
+      "declaration": "GaussianChains.cluster_ground_state_orbits",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersLock",
+      "line": 98,
+      "source_name": "cluster_ground_state_representatives",
+      "declaration": "GaussianChains.cluster_ground_state_representatives",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersMidpointKernel",
+      "line": 90,
+      "source_name": "packed_midpoint_locked",
+      "declaration": "GaussianChains.Clusters.packed_midpoint_locked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersMidpointPhysical",
+      "line": 70,
+      "source_name": "groundState_packed_midpoint",
+      "declaration": "GaussianChains.Clusters.groundState_packed_midpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersMidpointPhysical",
+      "line": 101,
+      "source_name": "groundState_packed_offsets_equal",
+      "declaration": "GaussianChains.Clusters.groundState_packed_offsets_equal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersRotation",
+      "line": 69,
+      "source_name": "exists_first_mode_aligned",
+      "declaration": "GaussianChains.exists_first_mode_aligned",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersSelectionBalanced",
+      "line": 95,
+      "source_name": "joined_groundState_balanced",
+      "declaration": "GaussianChains.Clusters.joined_groundState_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersSelectionBalanced",
+      "line": 157,
+      "source_name": "localized_groundState_balanced",
+      "declaration": "GaussianChains.Clusters.localized_groundState_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersSelectionKernel",
+      "line": 95,
+      "source_name": "angular_taylor_bounds",
+      "declaration": "GaussianChains.Clusters.angular_taylor_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersSelectionKernel",
+      "line": 96,
+      "source_name": "gaussian_two_block_taylor",
+      "declaration": "GaussianChains.Clusters.gaussian_two_block_taylor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersSelectionKernel",
+      "line": 152,
+      "source_name": "pairPath_derivative",
+      "declaration": "GaussianChains.Clusters.pairPath_derivative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersSelectionPhysical",
+      "line": 114,
+      "source_name": "imageEnergy_joined_taylor",
+      "declaration": "GaussianChains.Clusters.imageEnergy_joined_taylor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ClustersTwo",
+      "line": 240,
+      "source_name": "two_site_classification",
+      "declaration": "GaussianChains.two_site_classification",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CollisionClassification",
+      "line": 109,
+      "source_name": "six_collision_two_pairs",
+      "declaration": "GaussianChains.six_collision_two_pairs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CollisionClassification",
+      "line": 110,
+      "source_name": "open_infimum_dipole",
+      "declaration": "GaussianChains.open_infimum_dipole",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CollisionClassification",
+      "line": 111,
+      "source_name": "dipole_lt_strict_energy",
+      "declaration": "GaussianChains.dipole_lt_strict_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Counterexample",
+      "line": 29,
+      "source_name": "admissible_gaussian_counterexample",
+      "declaration": "AlternatingParticleChains.admissible_gaussian_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Counterexample",
+      "line": 30,
+      "source_name": "admissible_cells_and_energy_gap",
+      "declaration": "AlternatingParticleChains.admissible_cells_and_energy_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Direct",
+      "line": 94,
+      "source_name": "shell_margin",
+      "declaration": "AlternatingGaussian.Direct.shell_margin",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Direct",
+      "line": 95,
+      "source_name": "shell_positive",
+      "declaration": "AlternatingGaussian.Direct.shell_positive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "FourPointCounterexample",
+      "line": 152,
+      "source_name": "displacement_fixed_energy_lt",
+      "declaration": "AlternatingChains.Fourier.displacement_fixed_energy_lt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "GaussianClass",
+      "line": 35,
+      "source_name": "gaussian_profile_completely_monotone",
+      "declaration": "AlternatingParticleChains.gaussian_profile_completely_monotone",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "GaussianClass",
+      "line": 36,
+      "source_name": "gaussian_has_admissible_profile",
+      "declaration": "AlternatingParticleChains.gaussian_has_admissible_profile",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "GaussianDisplacementEnergy",
+      "line": 148,
+      "source_name": "displacement_energy_lt",
+      "declaration": "AlternatingChains.Fourier.displacement_energy_lt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "GaussianDisplacementEnergy",
+      "line": 149,
+      "source_name": "displacement_energy_lt_of_nome",
+      "declaration": "AlternatingChains.Fourier.displacement_energy_lt_of_nome",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "GaussianMargin",
+      "line": 20,
+      "source_name": "gaussian_energy_gap",
+      "declaration": "AlternatingGaussian.PhysicalCell.gaussian_energy_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ImageReindex",
+      "line": 43,
+      "source_name": "tsum_period_images",
+      "declaration": "AlternatingGaussian.PhysicalCell.tsum_period_images",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ImageReindex",
+      "line": 44,
+      "source_name": "tsum_signed_shells",
+      "declaration": "AlternatingGaussian.PhysicalCell.tsum_signed_shells",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PackedFaceModesAnalytic",
+      "line": 118,
+      "source_name": "complexFloorSlope_contDiffAt",
+      "declaration": "GaussianChains.PackedFace.complexFloorSlope_contDiffAt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PackedFaceTheorem",
+      "line": 70,
+      "source_name": "theorem_three",
+      "declaration": "GaussianChains.PackedFace.theorem_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ParticleDeficit",
+      "line": 97,
+      "source_name": "physical_semicircle_deficit",
+      "declaration": "GaussianChains.Occupation.physical_semicircle_deficit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ParticleEnergy",
+      "line": 48,
+      "source_name": "actual_pair_difference",
+      "declaration": "AlternatingGaussian.PhysicalCell.actual_pair_difference",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "ParticleEnergy",
+      "line": 49,
+      "source_name": "energy_difference",
+      "declaration": "AlternatingGaussian.PhysicalCell.energy_difference",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ParticleEnergy",
+      "line": 50,
+      "source_name": "gaussian_counterexample",
+      "declaration": "AlternatingGaussian.PhysicalCell.gaussian_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PeriodicGaussian",
+      "line": 166,
+      "source_name": "literal_gaussian_counterexample",
+      "declaration": "AlternatingGaussian.PhysicalCell.literal_gaussian_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PeriodicGaussian",
+      "line": 167,
+      "source_name": "periodEnergy_eq_energy",
+      "declaration": "AlternatingGaussian.PhysicalCell.periodEnergy_eq_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PeriodicGaussian",
+      "line": 168,
+      "source_name": "period_energy_counterexample",
+      "declaration": "AlternatingGaussian.PhysicalCell.period_energy_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PeriodicGaussian",
+      "line": 169,
+      "source_name": "gaussian_weight",
+      "declaration": "AlternatingGaussian.PhysicalCell.gaussian_weight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseStripDerivative",
+      "line": 96,
+      "source_name": "phaseWidth_hasDerivAt",
+      "declaration": "GaussianChains.PhaseStrip.phaseWidth_hasDerivAt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseStripRoots",
+      "line": 37,
+      "source_name": "table2_critical_floors",
+      "declaration": "GaussianChains.PhaseStrip.table2_critical_floors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseStripRoots",
+      "line": 38,
+      "source_name": "table2_face_slope_zero",
+      "declaration": "GaussianChains.PhaseStrip.table2_face_slope_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseStripRoots",
+      "line": 90,
+      "source_name": "phase_width_gt_00114",
+      "declaration": "GaussianChains.PhaseStrip.phase_width_gt_00114",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseStripRootsWidthEight",
+      "line": 120,
+      "source_name": "phase_derivatives_at_eight",
+      "declaration": "GaussianChains.PhaseStrip.phase_derivatives_at_eight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseStripRootsWidthEight",
+      "line": 121,
+      "source_name": "table2_phase_width_ends",
+      "declaration": "GaussianChains.PhaseStrip.table2_phase_width_ends",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseStripSlabs",
+      "line": 173,
+      "source_name": "slabCheck_sound",
+      "declaration": "GaussianChains.PhaseStrip.slabCheck_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseStripVerified",
+      "line": 158,
+      "source_name": "phaseWidth_deriv_bounds",
+      "declaration": "GaussianChains.PhaseStrip.phaseWidth_deriv_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhaseStripVerified",
+      "line": 159,
+      "source_name": "phaseWidth_extrema",
+      "declaration": "GaussianChains.PhaseStrip.phaseWidth_extrema",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalCellCore",
+      "line": 87,
+      "source_name": "uniform_admissible",
+      "declaration": "AlternatingGaussian.PhysicalCell.uniform_admissible",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalCellCore",
+      "line": 88,
+      "source_name": "shifted_admissible",
+      "declaration": "AlternatingGaussian.PhysicalCell.shifted_admissible",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalCellCore",
+      "line": 89,
+      "source_name": "step_iff_unique_image",
+      "declaration": "AlternatingGaussian.PhysicalCell.step_iff_unique_image",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalCellCore",
+      "line": 90,
+      "source_name": "step_periodic",
+      "declaration": "AlternatingGaussian.PhysicalCell.step_periodic",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalCellCore",
+      "line": 91,
+      "source_name": "counts_uniform",
+      "declaration": "AlternatingGaussian.PhysicalCell.counts_uniform",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalCellCore",
+      "line": 92,
+      "source_name": "counts_shifted",
+      "declaration": "AlternatingGaussian.PhysicalCell.counts_shifted",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalCellCore",
+      "line": 141,
+      "source_name": "matches_iff_image",
+      "declaration": "AlternatingGaussian.PhysicalCell.matches_iff_image",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalCellCore",
+      "line": 142,
+      "source_name": "matches_neg",
+      "declaration": "AlternatingGaussian.PhysicalCell.matches_neg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalCellCore",
+      "line": 168,
+      "source_name": "displacement_eq_zero_iff",
+      "declaration": "AlternatingGaussian.PhysicalCell.displacement_eq_zero_iff",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalGroundState",
+      "line": 54,
+      "source_name": "physical_groundState_iff",
+      "declaration": "GaussianChains.physical_groundState_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "PhysicalGroundState",
+      "line": 55,
+      "source_name": "physical_infimum_eq_minimumEnergy",
+      "declaration": "GaussianChains.physical_infimum_eq_minimumEnergy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasFull",
+      "line": 34,
+      "source_name": "atlas_localizes",
+      "declaration": "GaussianChains.Point22.Atlas.atlas_localizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasFull",
+      "line": 43,
+      "source_name": "physical_localize_all_words",
+      "declaration": "GaussianChains.Point22.Atlas.physical_localize_all_words",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasGradientLeaf",
+      "line": 93,
+      "source_name": "gradient434_excludes_max",
+      "declaration": "GaussianChains.Point22.Atlas.gradient434_excludes_max",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasRangeChecked",
+      "line": 79,
+      "source_name": "checked_claimIndex",
+      "declaration": "GaussianChains.Point22.Atlas.RangeTicks.checked_claimIndex",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasRangesSound",
+      "line": 119,
+      "source_name": "checkedClaim_valid",
+      "declaration": "GaussianChains.Point22.Atlas.checkedClaim_valid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasRangeTicks",
+      "line": 93,
+      "source_name": "of_check",
+      "declaration": "GaussianChains.Point22.Atlas.RangeTicks.of_check",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasScoreLink",
+      "line": 141,
+      "source_name": "atlasScore_placed",
+      "declaration": "GaussianChains.Point22.Atlas.atlasScore_placed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasScoreNumbers",
+      "line": 88,
+      "source_name": "internalTicks_sound",
+      "declaration": "GaussianChains.Point22.Atlas.internalTicks_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasScoreNumbers",
+      "line": 89,
+      "source_name": "witnessTicks_sound",
+      "declaration": "GaussianChains.Point22.Atlas.witnessTicks_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasTables",
+      "line": 55,
+      "source_name": "atlasRow_sound",
+      "declaration": "GaussianChains.Point22.Atlas.Tables.atlasRow_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasTablesChecked",
+      "line": 23,
+      "source_name": "verifiedRow_sound",
+      "declaration": "GaussianChains.Point22.Atlas.Tables.verifiedRow_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasTablesPilot",
+      "line": 29,
+      "source_name": "sample_band_zero",
+      "declaration": "GaussianChains.Point22.Atlas.Tables.sample_band_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasTablesPilot",
+      "line": 30,
+      "source_name": "first_eight_rows",
+      "declaration": "GaussianChains.Point22.Atlas.Tables.first_eight_rows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasVariations",
+      "line": 82,
+      "source_name": "ground_atlas_local_max",
+      "declaration": "GaussianChains.Point22.Atlas.ground_atlas_local_max",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22AtlasWords",
+      "line": 28,
+      "source_name": "all_words_accept",
+      "declaration": "GaussianChains.Point22.Atlas.all_words_accept",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22Contraction",
+      "line": 84,
+      "source_name": "local_contact_locking",
+      "declaration": "GaussianChains.Point22.local_contact_locking",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22Contraction",
+      "line": 85,
+      "source_name": "captured_groundState_packed",
+      "declaration": "GaussianChains.Point22.captured_groundState_packed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22CurvatureCertificate",
+      "line": 121,
+      "source_name": "certifiedBounds",
+      "declaration": "GaussianChains.Point22.Curvature.certifiedBounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22CurvatureCertificate",
+      "line": 122,
+      "source_name": "kernel₂_near",
+      "declaration": "GaussianChains.Point22.Curvature.kernel₂_near",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22Interior",
+      "line": 92,
+      "source_name": "all_slack_excluded",
+      "declaration": "GaussianChains.Point22.Interior.all_slack_excluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22Interior",
+      "line": 93,
+      "source_name": "groundState_has_contact",
+      "declaration": "GaussianChains.Point22.Interior.groundState_has_contact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22Local",
+      "line": 19,
+      "source_name": "global_shape_of_atlas",
+      "declaration": "GaussianChains.Point22.global_shape_of_atlas",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22LocalShape",
+      "line": 47,
+      "source_name": "unique_captured_minimum",
+      "declaration": "GaussianChains.Point22.unique_captured_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22Theorem",
+      "line": 30,
+      "source_name": "theorem6",
+      "declaration": "GaussianChains.Point22.theorem6",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22TwoModes",
+      "line": 71,
+      "source_name": "no_alternation_translatedTwoModes",
+      "declaration": "GaussianChains.Point22.no_alternation_translatedTwoModes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22TwoTreeRanges",
+      "line": 86,
+      "source_name": "two_tree_ranges_valid",
+      "declaration": "GaussianChains.Point22.Atlas.two_tree_ranges_valid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22TwoTrees",
+      "line": 54,
+      "source_name": "ground_word_cases",
+      "declaration": "GaussianChains.Point22.Atlas.ground_word_cases",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22TwoTrees",
+      "line": 55,
+      "source_name": "physical_localize_two_trees",
+      "declaration": "GaussianChains.Point22.Atlas.physical_localize_two_trees",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22TwoTreesComplete",
+      "line": 27,
+      "source_name": "physical_localize_two_trees_checked",
+      "declaration": "GaussianChains.Point22.Atlas.physical_localize_two_trees_checked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Point22TwoTreesComplete",
+      "line": 28,
+      "source_name": "theorem6_two_trees",
+      "declaration": "GaussianChains.Point22.Atlas.theorem6_two_trees",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripBlockProfile",
+      "line": 140,
+      "source_name": "ground_block_profile",
+      "declaration": "GaussianChains.Strip.ground_block_profile",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripChamberReduction",
+      "line": 77,
+      "source_name": "full_domain_from_support_exclusion",
+      "declaration": "GaussianChains.Strip.full_domain_from_support_exclusion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripCuts",
+      "line": 140,
+      "source_name": "gaussian_cut_conditions",
+      "declaration": "GaussianChains.Strip.gaussian_cut_conditions",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripFiveOne",
+      "line": 121,
+      "source_name": "fourContacts_excluded",
+      "declaration": "GaussianChains.Strip.fourContacts_excluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripFiveOne",
+      "line": 122,
+      "source_name": "physical_fourContacts_excluded",
+      "declaration": "GaussianChains.Strip.physical_fourContacts_excluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripSmallTheorem",
+      "line": 83,
+      "source_name": "small_floor_reduction",
+      "declaration": "GaussianChains.Strip.small_floor_reduction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripTheorem",
+      "line": 11,
+      "source_name": "theorem_five",
+      "declaration": "GaussianChains.Strip.theorem_five",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripTheoremAssembly",
+      "line": 62,
+      "source_name": "small_floor_full_classification",
+      "declaration": "GaussianChains.Strip.small_floor_full_classification",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripTheoremAssembly",
+      "line": 63,
+      "source_name": "theorem_five_of_excluded_rows",
+      "declaration": "GaussianChains.Strip.theorem_five_of_excluded_rows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripWitness",
+      "line": 161,
+      "source_name": "checkDimer_sound",
+      "declaration": "GaussianChains.Strip.checkDimer_sound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripWitness",
+      "line": 162,
+      "source_name": "dimerBox_energy_exclusion",
+      "declaration": "GaussianChains.Strip.dimerBox_energy_exclusion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "StripWitness",
+      "line": 163,
+      "source_name": "dimerBox_no_ground_state",
+      "declaration": "GaussianChains.Strip.dimerBox_no_ground_state",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}
