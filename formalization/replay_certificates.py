@@ -30,6 +30,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--work-dir", type=Path, required=True)
     parser.add_argument("--upstream-git", type=Path)
+    parser.add_argument("--use-numeric-transcript", action="store_true",
+                        help="compare results/certificates.txt from numeric in the same work directory")
     args = parser.parse_args()
     work = args.work_dir.resolve()
     setup = ["setup", "--work-dir", work]
@@ -39,8 +41,11 @@ def main():
     env = dict(os.environ, PYTHONPATH=str(work/"code"), PYTHONDONTWRITEBYTECODE="1")
     results = work / "results"
     log = results / "lean-formalization-python.txt"
-    with log.open("wb") as stream:
-        run(work / "code/replay_six_site_certificates.py", cwd=work, log=stream, env=env)
+    if args.use_numeric_transcript:
+        log = results / "certificates.txt"
+    else:
+        with log.open("wb") as stream:
+            run(work / "code/replay_six_site_certificates.py", cwd=work, log=stream, env=env)
     match(log, work / "logs/certificates.txt")
     print(f"Frozen verifier transcript: {len(log.read_text('utf8').splitlines())} lines.", flush=True)
 
@@ -53,7 +58,11 @@ def main():
             match(out/name, ROOT/name)
         run(ROOT/"band_row_proofs.py", "--candidates", out/"packets", "--output", ROOT, "--check", env=env)
         run(ROOT/"phase_strip_data.py", work, "--output", out, env=env)
-        for file in out.glob("PhaseStrip*.lean"):
+        expected = {"PhaseStripData", "PhaseStripVerified", *(f"PhaseStripPart{i}" for i in range(8))}
+        files = list(out.glob("PhaseStrip*.lean"))
+        if {file.stem for file in files} != expected:
+            raise ValueError("Phase-strip generator did not emit its complete module inventory")
+        for file in files:
             match(file, ROOT/file.name)
     run(ROOT.parent/"scripts/generate_root_witnesses.py", "--check", env=env)
     run(ROOT/"CertTreeAtlasExample.py", env=env)

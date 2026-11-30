@@ -4,16 +4,44 @@ The default starts with empty project outputs. --resume continues an earlier
 local build using Lake's dependency traces and reruns the final audit.
 """
 import argparse
+from contextlib import contextmanager
 import graphlib
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
 import sys
+import tempfile
 import tomllib
+from audit import central
 
 ROOT = Path(__file__).resolve().parent
-STANDARD = {"propext", "Quot.sound", "Classical.choice"}
+LEAN_COMMIT = "7e01a1bf5c70fc6167d49c345d3bf80596e9a79b"
+LAKE_VERSION = "Lake version 5.0.0-src+7e01a1b (Lean version 4.28.0)"
+
+
+def check_toolchain(lean, lake, lake_lean):
+    if not re.search(r"\bversion 4\.28\.0\b", lean) or LEAN_COMMIT not in lean:
+        raise ValueError(f"Use Lean 4.28.0 commit {LEAN_COMMIT}.")
+    if lake.strip() != LAKE_VERSION or lean.strip() != lake_lean.strip():
+        raise ValueError("Lake or its selected Lean differs from the pinned toolchain")
+
+
+@contextmanager
+def module_scheduler(root, jobs, env):
+    """Let one Lake schedule ready targets, with one thread per project compiler."""
+    # Lake and its compiler children otherwise inherit the same thread limit.
+    # The pinned Lake excludes weakLeanArgs from artifact dependency hashes.
+    with tempfile.NamedTemporaryFile(dir=root, prefix=".project-jobs-", suffix=".toml",
+                                     delete=False, mode="w", encoding="utf-8", newline="\n") as f:
+        config = Path(f.name)
+    try:
+        config.write_text('weakLeanArgs = ["-j1"]\n' + (root / "lakefile.toml").read_text("utf-8"),
+                          encoding="utf-8", newline="\n")
+        yield ["lake", "--file=" + config.name, "--no-cache", "build"], dict(env, LEAN_NUM_THREADS=str(jobs))
+    finally:
+        config.unlink(missing_ok=True)
 
 
 def proof_text(code):
@@ -56,11 +84,14 @@ def check_sources(modules):
     files = set(ROOT.glob("*.lean"))
     if set(paths) != files:
         raise SystemExit("The Lake roots and the proof source inventory differ.")
-    forbidden = re.compile(r"\b(?:sorry|admit|sorryAx|native_decide|axiom)\b")
+    forbidden = re.compile(
+        r"\b(?:sorry|admit|sorryAx|native_decide|axioms?|constant|constants|"
+        r"unsafe|partial|run_tac|run_cmd|ofReduceBool|ofReduceNat|implemented_by|extern)\b"
+    )
     imports = set()
     for path in paths:
         code = path.read_text(encoding="utf-8")
-        if forbidden.search(code) and (match := forbidden.search(proof_text(code))):
+        if forbidden.search(code) and (match := forbidden.search(proof_text(code).replace("#print axioms ", ""))):
             raise SystemExit(f"Inspect forbidden proof token {match[0]} in {path.name}.")
         imports.update(re.findall(r"^import (Mathlib(?:\.[\w.]+)*)$", code, re.M))
     return sorted(imports)
@@ -82,8 +113,8 @@ def main():
     build = ROOT / ".lake/build"
     if not args.resume and build.exists() and any(build.rglob("*.olean")):
         raise SystemExit("Use a fresh checkout for a cold rebuild, or --resume to continue this checkout.")
-    if not re.search(r"\bversion 4\.28\.0\b", run(["lean", "--version"], True)):
-        raise SystemExit("Use Lean 4.28.0.")
+    check_toolchain(run(["lean", "--version"], True), run(["lake", "--version"], True),
+                    run(["lake", "env", "lean", "--version"], True))
     config = tomllib.loads((ROOT / "lakefile.toml").read_text("utf-8"))
     roots = config["lean_lib"][0]["roots"]
     imports = check_sources(roots)
@@ -108,26 +139,20 @@ def main():
             lib = build / "lib/lean"
             order = [m for m in order if not ((lib/f"{m}.olean").is_file()
                                               and (lib/f"{m}.trace").is_file())]
-        for offset in range(0, len(order), args.batch_size):
-            group = order[offset:offset+args.batch_size]
-            run(["lake", "--no-cache", "build", *("+" + m for m in group)])
+        with module_scheduler(ROOT, args.batch_size, os.environ) as (lake, env):
+            for offset in range(0, len(order), args.batch_size):
+                group = order[offset:offset+args.batch_size]
+                subprocess.run([*lake, *("+" + m for m in group)], cwd=ROOT, check=True, env=env)
     # Lake validates the complete graph again, including its previous outputs.
     run(["lake", "--no-cache", "build"])
     for name in roots:
         if not (build / "lib/lean" / f"{name}.olean").is_file():
             raise SystemExit(f"The default target did not compile {name}.")
     audit = ROOT / "Axioms.lean"
-    expected = set(re.findall(r"^#print axioms ([\w.]+)$", audit.read_text("utf-8"), re.M))
     result = run(["lake", "env", "lean", str(audit)], True)
     print(result, end="")
-    rows = re.findall(r"'([^']+)' (?:depends on axioms:\s*\[([^\]]*)\]|does not depend on any axioms)", result)
-    if not expected or {name for name, _ in rows} != expected:
-        raise SystemExit("Missing or unexpected declarations in the axiom transcript.")
-    for name, axioms in rows:
-        deps = {a.strip() for a in axioms.split(",") if a.strip()}
-        if not deps.issubset(STANDARD):
-            raise SystemExit(f"Unexpected axiom dependencies for {name}: {deps - STANDARD}")
-    print(f"Verified {len(roots)} project modules and {len(expected)} audited declarations.")
+    actual = central(ROOT, result)
+    print(f"Verified {len(roots)} project modules and {len(actual)} audited declarations.")
 
 
 if __name__ == "__main__":

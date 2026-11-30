@@ -1,18 +1,19 @@
 cff-version: 1.2.0
-message: "Please cite the v1.0.1 research manuscript. Research coordination: yuri77521. AI research: OpenAI Codex (GPT-6.2 Astra)."
+message: "Use preferred-citation for the manuscript. Cite the versioned release and the commit in release.json for the verification software."
 type: software
-title: "Exact clusters and global transitions in periodic alternating Gaussian chains with a minimum spacing"
+title: "Alternating Gaussian chains: proofs, certificates and reproduction software"
 authors:
   - name: "Independent Research Project"
-version: "1.0.1"
+version: "1.2.0"
+date-released: "2026-11-30"
 repository-code: "https://github.com/yuri77521/alternating-gaussian-chains"
-url: "https://github.com/yuri77521/alternating-gaussian-chains/releases/tag/v1.0.1"
+url: "https://github.com/yuri77521/alternating-gaussian-chains/releases/tag/v1.2.0"
 preferred-citation:
   type: unpublished
   title: "Exact clusters and global transitions in periodic alternating Gaussian chains with a minimum spacing"
   authors:
     - name: "Independent Research Project"
   year: 2026
-  version: "1.0.1"
-  notes: "Research coordination: yuri77521. AI research: OpenAI Codex (GPT-6.2 Astra). English and Traditional Chinese manuscripts."
-  url: "https://github.com/yuri77521/alternating-gaussian-chains/releases/tag/v1.0.1"
+  version: "1.2.0"
+  notes: "Unpublished bilingual research manuscript, version 1.2.0. Research coordination: yuri77521. AI research: OpenAI Codex (GPT-6.2 Astra)."
+  url: "https://github.com/yuri77521/alternating-gaussian-chains/releases/tag/v1.2.0"

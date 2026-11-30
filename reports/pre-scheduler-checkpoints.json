@@ -1,0 +1,99 @@
+{
+  "scope": "Deliberately interrupted earlier scheduler. No objects from these runs are admitted into the latest clean verification workspaces.",
+  "source_commit": "5e3a38cf0ce8505d74bb7d3eb88fb3f602e9db05",
+  "runs": {
+    "linux-cold": {
+      "checkpoint": {
+        "modules_with_objects_and_traces": 394,
+        "sorted_names_sha256": "289d8efc6404f943198b563e94c60a1e55170bbd6435ba908e1e86bd2eb0b054",
+        "initial_objects": 0,
+        "termination": "Deliberately stopped between Lake batches after switching to the revised scheduler",
+        "completed_central_audit": false
+      },
+      "driver_exit_code": 1,
+      "driver_elapsed_seconds": 3526.485,
+      "driver_error": "build exited -9; see build.log",
+      "stages": [
+        {
+          "name": "release-inputs",
+          "status": "passed",
+          "elapsed_s": 0.078
+        },
+        {
+          "name": "representative-numerical-certificates",
+          "status": "passed",
+          "elapsed_s": 3.149
+        },
+        {
+          "name": "isolated-proof-workspace",
+          "status": "passed",
+          "elapsed_s": 2.577
+        },
+        {
+          "name": "fetch-toolchain",
+          "status": "passed",
+          "elapsed_s": 47.262
+        },
+        {
+          "name": "locked-dependencies",
+          "status": "passed",
+          "elapsed_s": 36.897
+        },
+        {
+          "name": "compile-all-project-modules",
+          "status": "failed",
+          "elapsed_s": 3436.485
+        }
+      ],
+      "metric_scope": "compile stage and descendants (including official dependency cache fetch)",
+      "peak_sampled_tree_rss_bytes": 5613240320,
+      "samples": 17121,
+      "interval_seconds": 0.2,
+      "source_debug_status": "clean"
+    },
+    "windows-full": {
+      "checkpoint": {
+        "modules_with_objects_and_traces": 149,
+        "sorted_names_sha256": "f01b1c7009f65ac15355c79fef1f37ba8e8804026252afa7f70dd8eec3114411",
+        "initial_objects": 0,
+        "termination": "Deliberately stopped between Lake batches after switching to the revised scheduler",
+        "completed_central_audit": false
+      },
+      "driver_exit_code": 1,
+      "driver_elapsed_seconds": 2734.812,
+      "driver_error": "build exited 15; see build.log",
+      "stages": [
+        {
+          "name": "release-inputs",
+          "status": "passed",
+          "elapsed_s": 5.031
+        },
+        {
+          "name": "representative-numerical-certificates",
+          "status": "passed",
+          "elapsed_s": 2.969
+        },
+        {
+          "name": "isolated-proof-workspace",
+          "status": "passed",
+          "elapsed_s": 74.531
+        },
+        {
+          "name": "locked-dependencies",
+          "status": "passed",
+          "elapsed_s": 9.14
+        },
+        {
+          "name": "compile-all-project-modules",
+          "status": "failed",
+          "elapsed_s": 2643.141
+        }
+      ],
+      "metric_scope": "whole CLI process tree",
+      "peak_sampled_tree_rss_bytes": 3408019456,
+      "samples": 13024,
+      "interval_seconds": 0.2,
+      "source_debug_status": "clean"
+    }
+  }
+}

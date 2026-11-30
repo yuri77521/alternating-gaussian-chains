@@ -1,0 +1,64 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "physical_cpus": 16,
+  "logical_cpus": 24,
+  "ram_bytes": 34049220608,
+  "python": "3.12.10",
+  "psutil": "7.1.3",
+  "rebuild_py_sha256": "f21eea477752e6a63e59c05bee7661745638d3dbdd0c7909495b094a99656966",
+  "source_baseline": "05f75bce036b3b399c4b6df8eadaabfbe52ff6b5",
+  "source_sha256": {
+    "BandVerifiedCachePacking": "f9bf4778fe61687eb7264519529758ac9710c6126c2ed4eed545404ccf85e052",
+    "BandVerifiedCacheRangeDefs": "8598f93d329085a79be6dcfaefd5b84b7d217c52125ea14617f3c2069544451e"
+  },
+  "sampling_interval_s": 0.02,
+  "measurements": [
+    {
+      "jobs": 1,
+      "lake_scheduler_threads": 1,
+      "project_threads_per_compiler": 1,
+      "projects_compiled": 2,
+      "initial_project_oleans": 0,
+      "elapsed_seconds": 6.188,
+      "peak_sampled_process_tree_rss_bytes": 745652224,
+      "peak_simultaneous_project_compilers": 1,
+      "observed_compiler_windows_s": {
+        "BandVerifiedCachePacking": [
+          1.391,
+          2.86
+        ],
+        "BandVerifiedCacheRangeDefs": [
+          4.453,
+          6.016
+        ]
+      },
+      "samples": 206,
+      "original_config_rehash_no_build_exit": 0,
+      "exit_code": 0
+    },
+    {
+      "jobs": 2,
+      "lake_scheduler_threads": 2,
+      "project_threads_per_compiler": 1,
+      "projects_compiled": 2,
+      "initial_project_oleans": 0,
+      "elapsed_seconds": 3.359,
+      "peak_sampled_process_tree_rss_bytes": 1010659328,
+      "peak_simultaneous_project_compilers": 2,
+      "observed_compiler_windows_s": {
+        "BandVerifiedCachePacking": [
+          1.468,
+          3.25
+        ],
+        "BandVerifiedCacheRangeDefs": [
+          1.468,
+          3.25
+        ]
+      },
+      "samples": 111,
+      "original_config_rehash_no_build_exit": 0,
+      "exit_code": 0
+    }
+  ]
+}

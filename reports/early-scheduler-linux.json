@@ -1,0 +1,35 @@
+{
+  "source_commit": "5e3a38cf0ce8505d74bb7d3eb88fb3f602e9db05",
+  "utc_checked": "2026-11-29T20:04:17.597507+00:00",
+  "requested_jobs": 2,
+  "lean_num_threads": "1",
+  "batch": [
+    "Point22AtlasRangeGroup110Part4",
+    "Point22AtlasWord111111Page1"
+  ],
+  "direct_imports": {
+    "Point22AtlasRangeGroup110Part4": [
+      "Point22AtlasRangeGroup110Part3"
+    ],
+    "Point22AtlasWord111111Page1": [
+      "Point22AtlasWord111111Page0"
+    ]
+  },
+  "neither_imports_other_transitively": true,
+  "observed_peak_concurrent_lean_children": 1,
+  "sample_count": 60,
+  "sample_interval_s": 0.2,
+  "objects": {
+    "Point22AtlasRangeGroup110Part4": {
+      "start_s_from_lake_process": 2.04,
+      "last_seen_s_from_lake_process": 11.58,
+      "olean_write_s_from_lake_process": 11.73
+    },
+    "Point22AtlasWord111111Page1": {
+      "start_s_from_lake_process": 11.88,
+      "last_seen_s_from_lake_process": 20.409,
+      "olean_write_s_from_lake_process": 20.438
+    }
+  },
+  "method": "Read Linux /proc stat start ticks and sampled living direct Lean children. Relative times share CLOCK_BOOTTIME. Object write time uses the kernel file mtime mapped to the same clock."
+}

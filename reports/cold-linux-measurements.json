@@ -1,0 +1,79 @@
+{
+  "scope": "Cold CLI and its descendants in a clean container, no preexisting project objects, toolchain or dependency caches",
+  "started_utc": "2026-11-29T20:27:39.866076+00:00",
+  "source_commit": "46c6098f56a797f8a71bd933eb820f65b5c3429f",
+  "exit_code": 0,
+  "workers": 3,
+  "cgroup_limits_initial": {
+    "cpu.max": "400000 100000",
+    "memory.max": "7516192768",
+    "memory.swap.max": "3221225472"
+  },
+  "cgroup_limits_final": {
+    "cpu.max": "400000 100000",
+    "memory.max": "7516192768",
+    "memory.swap.max": "3221225472"
+  },
+  "cgroup_lifetime_peak_bytes": 7516200960,
+  "elapsed_seconds": 19645.113,
+  "sample_interval_s": 0.2,
+  "samples": 97815,
+  "full_cli_peak_sampled_tree_rss_bytes": 13502709760,
+  "source_stage_peak_sampled_tree_rss_bytes": 13502709760,
+  "source_stage_samples": 96330,
+  "observed_concurrent_example": [
+    "AlternatingMoments",
+    "ChainGeometry"
+  ],
+  "cgroup_memory_events": "low 0\nhigh 0\nmax 121413\noom 0\noom_kill 0\noom_group_kill 0\n",
+  "sampled_compiler_population": "Lean -o processes with source paths below formalization, including nested dependency packages used to obtain the upstream cache",
+  "distinct_sampled_module_names_including_dependency_tools": 1150,
+  "all_sampled_compilers_including_dependency_tools_used_j1": false,
+  "max_simultaneous_sampled_compilers_including_dependency_tools": 3,
+  "observed_simultaneous_root_compilers": 3,
+  "observed_three_root_compilers": [
+    "BandVerifiedCacheProof0Part0",
+    "BandVerifiedCacheProof1Part0",
+    "BandVerifiedCacheProof2Part0"
+  ],
+  "expected_roots": 1141,
+  "checked_fresh_root_traces": 1141,
+  "distinct_root_traces_with_single_thread_arg": 1141,
+  "whole_work_tree_bytes": 9132559016,
+  "project_build_bytes": 2617425247,
+  "third_party_packages_bytes": 2806438946,
+  "measurement_notes": "Monotonic wall time, 0.2 s requested process-tree RSS sampling under Linux /proc; sum includes shared resident mappings once per observed process. The cgroup lifetime peak includes charged file cache and bootstrap.",
+  "driver_elapsed_seconds": 19644.717,
+  "driver_report_sha256": "4a63686c3eee2a1dd4eefeb19a9fa680d65dca0be6a02885eeb4609bd09911ff",
+  "source_query_sites": 264,
+  "distinct_audited_declarations_at_source_sites": 223,
+  "linux_source_sites_match_windows_live_audit": true,
+  "linux_central_transcript_matches_public_baseline": true,
+  "source_site_records_sha256": "c53a43ddd9957f3cb2b390e9a5089747f0cc48bd54d7f78fa685a8a3c1476e81",
+  "log_sha256": {
+    "build.log": "c7884ef085f1ec38dca1e6678e86b83f22af5f77db81a9ca1ced012c6037f3b3",
+    "package-checkouts.log": "f405a599c628c7692e00897dc0c5bce411c5f58eb4d25c94c56a786a0cb92816",
+    "central-axioms.log": "e4bf47d1d7b51aa516f29a8f2a6d0eb950bfea7431f8c139e86744fdf931b0dd",
+    "numerics.log": "0f2c6fb361bc659d7111e19d67722d90a6714c19fbd301754f258ab029528a68",
+    "certificates.log": "bcc05e715efcb061c32814167c9041ea3e8254dbfa39001e58d056326ae534be",
+    "grid-tables.log": "98eefa1bc7e7cfcc371e362a5492099133c864fbded7465f771920dd9eb2e836"
+  },
+  "grid_comparison_transcript": [
+    "8: 8193 grid nodes",
+    "8.25: 8193 grid nodes",
+    "8.75: 8193 grid nodes",
+    "22-face: 16001 grid nodes",
+    "22-atlas: 32001 grid nodes",
+    "s=8: 49158 integer endpoints agree",
+    "s=8.25: 49158 integer endpoints agree",
+    "s=8.75: 49158 integer endpoints agree",
+    "s=22 face table: 48000 midpoints and three maximal radii agree",
+    "s=22 atlas table: 192000 integer endpoints agree"
+  ],
+  "numerical_comparison_transcript": [
+    "certificates: 243 certified transcript lines matched",
+    "supplementary: 21 certified transcript lines matched",
+    "rounding-low: 2 certified transcript lines matched",
+    "rounding-high: 2 certified transcript lines matched"
+  ]
+}

@@ -1,5 +1,7 @@
 # Alternating Gaussian chains · Lean 4
 
+v1.2.0 的三种验证入口、机器报告及缓存规则见 [Reproduction Guide](../docs/REPRODUCTION.md)。[本次公理复核](../docs/TRUST-AUDIT.md) 和 [本次运行结果](../docs/REPRODUCTION-RESULTS.md) 分别列出实测范围。
+
 论文 v1.0.1 的六项编号结果已全部通过 Lean。范围、直接依赖、声明名称和冷重建记录见[逐项验收表](RESULTS.md)。[公理审计入口](Axioms.lean) 与[实际输出](AXIOMS.txt) 可逐项对照。
 
 All six numbered results have Lean proofs. To review them, start with the statements and their hypotheses, then follow the certificate soundness proofs before reading individual generated boxes.
@@ -28,9 +30,9 @@ cd formalization
 python rebuild.py
 ```
 
-`setup.py` 默认从公开上游取得固定提交的 14 个 Lean 模块、工具链文件及 Lake manifest，并从本仓库的冻结 Git 对象恢复 `AlternatingMoments.lean`。已有上游完整副本时，可向 `rebuild.py` 提供 `--upstream-git PATH`。本文使用上表列出的固定版本。[输入恢复脚本](setup.py) · [原始权属记录](../THIRD-PARTY.md)
+`setup.py` 默认从公开上游取得固定提交的 14 个 Lean 模块、工具链文件及 Lake manifest，并从本仓库的冻结 study 源文件按 SHA-256 核对并恢复 `AlternatingMoments.lean`。已有上游完整副本时，可向 `rebuild.py` 提供 `--upstream-git PATH`。本文使用上表列出的固定版本。[输入恢复脚本](setup.py) · [原始权属记录](../THIRD-PARTY.md)
 
-`rebuild.py` 在项目自己的 `.lake/build` 为空时运行。它获取所需第三方 mathlib 缓存、核对 manifest 中每个包的 Git revision、执行默认 Lake 构建，再核对所有预期的公理报告。已准备好固定版本的第三方 `.lake/packages` 时可加 `--installed-dependencies`。脚本默认按依赖顺序每批构建两个模块，再运行同一个 Lake 默认目标。可用 `--batch-size` 调整并行批次。构建完成后可用以下命令独立复核。
+`rebuild.py` 在项目自己的 `.lake/build` 为空时运行。它获取所需第三方 mathlib 缓存、核对 manifest 中每个包的 Git revision、执行默认 Lake 构建，再核对所有预期的公理报告。已准备好固定版本的第三方 `.lake/packages` 时可加 `--installed-dependencies`。默认每批向一个 Lake 调度器提交两个模块。正数 `--batch-size N` 同时指定每批目标上限和 Lake 的调度线程数；已满足依赖的目标可并发编译，每个项目模块的 Lean 编译器使用一个线程。可用 `--batch-size 1` 串行编译。最后仍用原始配置检查默认目标。构建完成后可用以下命令独立复核。
 
 ```sh
 lake build

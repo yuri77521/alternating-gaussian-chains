@@ -1,0 +1,32 @@
+{
+  "scope": "Candidate verification files that differ from the proof baseline. The entire Git tree of the listed candidate commit was checked out in the clean Linux container.",
+  "source_commit": "46c6098f56a797f8a71bd933eb820f65b5c3429f",
+  "source_status": "clean",
+  "proof_baseline": "05f75bce036b3b399c4b6df8eadaabfbe52ff6b5",
+  "sha256": {
+    "formalization/audit.py": "e73a88b1e1c78838ec49371cd08bf4bd6e4cfb4c54eafdf87b8ea71a567a7f5a",
+    "formalization/rebuild.py": "f21eea477752e6a63e59c05bee7661745638d3dbdd0c7909495b094a99656966",
+    "formalization/replay_certificates.py": "b13f5d67c67a3bff73385e12858729eed9d25097e1cd0c60aa6960e927110015",
+    "formalization/setup.py": "c9b7f34ed0eef02f1f2a7fe2d29856fb79adbe5ca42b2ef8921197bf40f06619",
+    "formalization/upstream-inputs.sha256": "40cbed2bc15d62aed768c79aa7fbee1861c3e06fcef27c2837f23c061a607c82",
+    "scripts/fetch_lean_packages.py": "5624b1ea714477eba01d93a95e3dbace5d54b444f40dfca9230959d81ca65af5",
+    "scripts/verify.py": "c081d9607a890d3f59628262bc5a7ff37a6ca74522724d6b4f67d772a917ca64"
+  },
+  "environment": {
+    "docker_engine": "29.0.1",
+    "image": "public.ecr.aws/docker/library/python@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db",
+    "mounts": [],
+    "cpu_quota": 4,
+    "logical_cpus_visible": 24,
+    "docker_vm_ram_bytes": 16611692544,
+    "cgroup_memory_max_bytes": 7516192768,
+    "cgroup_swap_max_bytes": 3221225472,
+    "workspace_free_start_bytes": 1000205840384,
+    "git": "1:2.39.5-0+deb12u3",
+    "curl": "7.88.1-10+deb12u15",
+    "tar": "1.34+dfsg-1.2+deb12u1",
+    "zstd": "1.5.4+dfsg2-5+deb12u1",
+    "xz_utils": "5.4.1-1+deb12u2",
+    "ca_certificates": "20250419~deb12u2"
+  }
+}

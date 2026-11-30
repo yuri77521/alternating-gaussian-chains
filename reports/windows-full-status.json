@@ -1,0 +1,10 @@
+{
+  "tier": "full",
+  "platform": "Windows x86-64",
+  "source_commit": "46c6098f56a797f8a71bd933eb820f65b5c3429f",
+  "status": "skipped",
+  "reason": "The project lead elected to use the Linux cold run for full source verification.",
+  "started": false,
+  "exit_code": null,
+  "project_objects_built": 0
+}

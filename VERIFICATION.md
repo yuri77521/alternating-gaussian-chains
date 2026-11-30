@@ -1,4 +1,6 @@
-# Standalone reproduction
+# v1.0.1 standalone reproduction
+
+This record describes the frozen paper distribution. For the six-result candidate, see the [v1.2.0-rc.1 reproduction guide](docs/REPRODUCTION.md) and [current run record](docs/REPRODUCTION-RESULTS.md).
 
 ## Public inputs
 

@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "release_candidate": "1.2.0-rc.1",
+  "run_date": "2026-11-30 (Asia/Hong_Kong)",
+  "source_commit": "05f75bce036b3b399c4b6df8eadaabfbe52ff6b5",
+  "upstream_commit": "3389797a4aac8ed1c65e93c864cfa2305b65359a",
+  "numeric_exit_code": 0,
+  "environment": {
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+    "os_release": "Debian GNU/Linux 12 (bookworm)",
+    "debian_version": "12.11",
+    "python": "3.12.10",
+    "implementation": "CPython",
+    "image": "public.ecr.aws/docker/library/python@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db",
+    "cpu_model": "Intel(R) Core(TM) i7-14650HX",
+    "cpu_max": "100000 100000",
+    "memory_limit_bytes": 2147483648,
+    "container_disk_bytes": 1081101176832
+  },
+  "inputs": {
+    "project_source": "Git archive, no project build cache",
+    "study_package_files_checked": 73,
+    "upstream_files_fetched_and_hash_checked": 17,
+    "figure_wheels": {
+      "contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "875f42444c9cf48d56f724f2637e60d0f73b3b12c9041e1484580a233edf9591",
+      "cycler-0.12.1-py3-none-any.whl": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "b5d90b9fac1989a85661c3e4b2a9d482f98b62b7fdc817178f117a26e7329118",
+      "kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "34633ecf50d16187ab8e5528b7a2530f2feb4e23f300db4672538b51cfc5cd38",
+      "matplotlib-3.10.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "3ab4aabc72de4ff77b3ec33a6d78a68227bf1123465887f9905ba79184a1cc04",
+      "numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507",
+      "packaging-26.4-py3-none-any.whl": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+      "pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca",
+      "pyparsing-3.3.3-py3-none-any.whl": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "python_dateutil-4.0.0-py3-none-any.whl": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+      "tzdata-2026.6-py2.py3-none-any.whl": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+    },
+    "figure_fonts": {
+      "NotoSerifCJKtc-Bold.otf": "a4441a76dbf56719600c5dcbd5b5e5a068a20944cc41c959487a657133576ee6",
+      "NotoSerifCJKtc-Regular.otf": "234301038e76e7c35c43113785024700c4e4fe7bdce1d1fbbc42fca7e6683798"
+    }
+  },
+  "numeric": [
+    {
+      "group": "gaussian-infimum",
+      "exit_code": 0,
+      "normalized_line_count": 33,
+      "normalized_sha256": "ec67a7011ee1f5d0a24e9c4e83a3fcc9f171d32de455eda8a8390c983d37bbd6",
+      "archived_normalized_sha256": "ec67a7011ee1f5d0a24e9c4e83a3fcc9f171d32de455eda8a8390c983d37bbd6",
+      "all_lines_match": true
+    },
+    {
+      "group": "exact-clusters",
+      "exit_code": 0,
+      "normalized_line_count": 62,
+      "normalized_sha256": "03ddf6b9638b738f220f4763f81c16622a3fa39597d97696b3e19e212d17eec2",
+      "archived_normalized_sha256": "03ddf6b9638b738f220f4763f81c16622a3fa39597d97696b3e19e212d17eec2",
+      "all_lines_match": true
+    },
+    {
+      "group": "certificates",
+      "exit_code": 0,
+      "normalized_line_count": 243,
+      "normalized_sha256": "ac7495164047f392cd28b5f4bdbf416320c23b950159bfc1b42ccbcfb3ddcfb7",
+      "archived_normalized_sha256": "ac7495164047f392cd28b5f4bdbf416320c23b950159bfc1b42ccbcfb3ddcfb7",
+      "all_lines_match": true,
+      "strict_lines": 243,
+      "strict_match": true
+    },
+    {
+      "group": "supplementary",
+      "exit_code": 0,
+      "normalized_line_count": 34,
+      "normalized_sha256": "e4b2531565cde2beee91882c27593ec5711eb73aaffd883f718443330659068f",
+      "archived_normalized_sha256": "e4b2531565cde2beee91882c27593ec5711eb73aaffd883f718443330659068f",
+      "all_lines_match": true,
+      "strict_lines": 21,
+      "strict_match": true
+    },
+    {
+      "group": "rounding-low",
+      "exit_code": 0,
+      "normalized_line_count": 2,
+      "normalized_sha256": "263a19bff3799e01cc2309782c3baefbebf6ddb70d60543fc99cbcedd581bc09",
+      "archived_normalized_sha256": "263a19bff3799e01cc2309782c3baefbebf6ddb70d60543fc99cbcedd581bc09",
+      "all_lines_match": true,
+      "strict_lines": 2,
+      "strict_match": true
+    },
+    {
+      "group": "rounding-high",
+      "exit_code": 0,
+      "normalized_line_count": 2,
+      "normalized_sha256": "8fcf29c17204b471d9e6516a45779b3cb1bb8de20c38c23d22c4152105a5b5cc",
+      "archived_normalized_sha256": "8fcf29c17204b471d9e6516a45779b3cb1bb8de20c38c23d22c4152105a5b5cc",
+      "all_lines_match": true,
+      "strict_lines": 2,
+      "strict_match": true
+    },
+    {
+      "group": "mesh-and-seeds",
+      "exit_code": 0,
+      "normalized_line_count": 22,
+      "normalized_sha256": "d2ce3d37348cead9f92564ee36241751be5ee8597909650991bca1e467a082a4",
+      "archived_normalized_sha256": "ff1bfb5d484253d1ee1be87e441ec74fae3ab2f90e7cfda0d149b83fff1a45ea",
+      "all_lines_match": false
+    },
+    {
+      "group": "search-9",
+      "exit_code": 0,
+      "normalized_line_count": 70,
+      "normalized_sha256": "50e6ae717a0ef701150e5facd020382959717797de26dbac6db4dd5b80084977",
+      "archived_normalized_sha256": "06011e377c49dbe45e96e3f23728f4c51e1edb86abaf8d427b5b37b1b5eb4352",
+      "all_lines_match": false
+    },
+    {
+      "group": "search-825",
+      "exit_code": 0,
+      "normalized_line_count": 39,
+      "normalized_sha256": "244af363aaf10a096009eaf3d8648daf2dfbe5d68539541702ad6ca901926d0d",
+      "archived_normalized_sha256": "fb9bd9654ee0e60d1f93d70a4bb306d2612346a6fb17a4649fb7a31c57c9c1d0",
+      "all_lines_match": false
+    },
+    {
+      "group": "search-85",
+      "exit_code": 0,
+      "normalized_line_count": 38,
+      "normalized_sha256": "a8d1b5fc1a4a48e46b414f8dec6c9a2a9c4552ac67e4947ba8e9fc1e299e3950",
+      "archived_normalized_sha256": "40592c121a993a337b5757c0a6148090825cf6227ffda19894e1ed9185419b31",
+      "all_lines_match": false
+    },
+    {
+      "group": "search-875",
+      "exit_code": 0,
+      "normalized_line_count": 32,
+      "normalized_sha256": "9dff1752ad112e8f397597c13e3c2ac7170b0e301e89b44f8cccdd1567c755db",
+      "archived_normalized_sha256": "610047573693a8d4a03478838bd90f502f416394ec7012c9bc796e7036c2afc1",
+      "all_lines_match": false
+    }
+  ],
+  "extra": [
+    {
+      "stage": "figure-en",
+      "exit_code": 0,
+      "seconds": 10.969,
+      "sha256": "777c5f14a0bdd5e4bca49844d6952b6553d5a8fd279792aea2c920352a9cfa58",
+      "archived_sha256": "0d6142f3e788c2a385ec8357bd0500ffdf1a3f345b04b39f3ced965ed7d633a7",
+      "size": [
+        1802,
+        816
+      ],
+      "same_size": true,
+      "pixels_equal": true,
+      "different_pixels": 0
+    },
+    {
+      "stage": "figure-zh",
+      "exit_code": 0,
+      "seconds": 11.215,
+      "sha256": "d88d0397b8798a11fdd4e582ab3c29bc2a367fe42909878010f1b3d143729e74",
+      "archived_sha256": "f8af22e9c3636eb3cadd29ef7af0e961c293c3b6e60f35524cc03e64106a58af",
+      "size": [
+        1802,
+        816
+      ],
+      "same_size": true,
+      "pixels_equal": true,
+      "different_pixels": 0
+    },
+    {
+      "stage": "certificate-regeneration",
+      "exit_code": 0,
+      "seconds": 88.189
+    }
+  ],
+  "candidate_generator_check": {
+    "exit_code": 0,
+    "use_numeric_transcript": true,
+    "driver_sha256": "b13f5d67c67a3bff73385e12858729eed9d25097e1cd0c60aa6960e927110015"
+  },
+  "typesetting": {
+    "executed_with": "Tectonic 0.17.0, upstream x86_64-unknown-linux-musl release",
+    "tectonic_tarball_sha256": "8533d07f9ccbd7a65824b9e0459041bca34af1eb33daba48f59215593753a3b7",
+    "bundle": "v33",
+    "bundle_content_id": "6ffe055852f8faf66c0acbe1a7fb27f87b869a90bad1204f3bf4d9683f597c7c",
+    "candidate_builder_sha256": "e81bca64cd4bd35b571bfde9c4a2e5348b096771add4a604218a9f3431b278c6",
+    "candidate_tex_sha256": {
+      "article.tex": "d3e31723cf1bfe2d64b639b68a4bdb06d0bc689fb8d21c7ed5ba22109d21e9b0",
+      "evidence.tex": "b5ab851b9d34178bd4566dcc5cfb1fca526a66a1c40b4fc15acf8e229ad2bcab",
+      "model.tex": "b7df1123d25a07b2b173adbc45d761cf79e2a16e692d2d245006a38199de23f0",
+      "paper-en.tex": "3473922a42853f0d61b4b237e5e92ffa3d73e9515641ab4ec326666b0014fe0e",
+      "paper-zh.tex": "378015267117bb6860c8074ff95a377b6d4ff6fc84c9971be57bc0a88a1ecbd2",
+      "references.tex": "3d0e16e9a8d8c5fc82eca69e720dc6b1db1fde36313c7378723d0e499234e478"
+    },
+    "figures_embedded": "archived PNG files",
+    "labels_crosschecked": 27,
+    "citations_crosschecked": 11,
+    "candidate_final_run": "Final candidate TeX sources and fixed archived images recompiled in a new output directory with --only-cached. The same isolated Linux container reused the previously downloaded, verified v33 resources and pinned font files. Both regenerated PDF files were compared byte for byte with the candidate files.",
+    "artifacts": [
+      {
+        "edition": "historical",
+        "file": "paper-en.pdf",
+        "sha256": "5a38da59d77d1fed8ba65ad78459dd0512e0fae5cf410fedb6ece2380013fd6d",
+        "archived_reference_sha256": "5a38da59d77d1fed8ba65ad78459dd0512e0fae5cf410fedb6ece2380013fd6d",
+        "identical_bytes": true
+      },
+      {
+        "edition": "historical",
+        "file": "paper-zh.pdf",
+        "sha256": "8cca0438b6400e0e6f03007ed6497a455dd333e8074935a8e5c2a559c8376e3e",
+        "archived_reference_sha256": "8cca0438b6400e0e6f03007ed6497a455dd333e8074935a8e5c2a559c8376e3e",
+        "identical_bytes": true
+      },
+      {
+        "edition": "candidate",
+        "file": "paper-en.pdf",
+        "sha256": "a0b68d5de728ad3b3b6fe968aed6d9f9633e2e4bd4ae3d39b50dcbbc25344155",
+        "archived_reference_sha256": "a0b68d5de728ad3b3b6fe968aed6d9f9633e2e4bd4ae3d39b50dcbbc25344155",
+        "identical_bytes": true
+      },
+      {
+        "edition": "candidate",
+        "file": "paper-zh.pdf",
+        "sha256": "7592e4607db17c24e5fe68ea4919be0e22a8ba251c505c197202151fce449c62",
+        "archived_reference_sha256": "7592e4607db17c24e5fe68ea4919be0e22a8ba251c505c197202151fce449c62",
+        "identical_bytes": true
+      }
+    ]
+  }
+}

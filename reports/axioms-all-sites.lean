@@ -1,0 +1,378 @@
+import AlternatingMoments
+import ArithmeticBounds
+import Axioms
+import BandContractWitness
+import BandGlobal
+import BandLocalProof
+import BandPhysical
+import BandPhysicalSchedule
+import BandRowsDecided
+import BandRowsVerified
+import BandSlabLowerChecked
+import BandSlabNarrowChecked
+import BandSlabUpperChecked
+import BandTaylor
+import BandTaylorCache
+import BandTaylorFloor
+import BandVerifiedCacheCertified
+import BandVerifiedCacheFirstPhysical
+import BandVerifiedCacheFirstRow
+import BandVerifiedCacheOracleSound
+import BandVerifiedCacheProof0
+import BandVerifiedCacheProof1
+import BandVerifiedCacheProof2
+import BandVerifiedCacheRange
+import BandVerifiedCacheRows
+import BandVerifiedCacheSeeds
+import BifurcationMinimizers
+import BifurcationProposition
+import CertRoot
+import CertRootFace
+import CertRootSimple
+import CertRootValue
+import CertRootWitness
+import CertRootWitnessData
+import CertTreeAtlasExample
+import CertTreeGrid
+import CertTreeGridCache
+import CertTreeStripCache
+import CertTreeTails
+import ChainFourier
+import ChainUniform
+import ClusterSeriesCandidate
+import ClusterSeriesDipole
+import ClusterSeriesEnergy
+import ClusterSeriesOrbitsPacked
+import ClusterSeriesOrbitsSwap
+import ClusterSeriesTheorems
+import ClusterSeriesTwo
+import ClustersContactFeasible
+import ClustersContactPacked
+import ClustersLocalizationEnergy
+import ClustersLocalizationModes
+import ClustersLocalizationPhysical
+import ClustersLocalizationSharp
+import ClustersLocalizedCut
+import ClustersLock
+import ClustersMidpointKernel
+import ClustersMidpointPhysical
+import ClustersRotation
+import ClustersSelectionBalanced
+import ClustersSelectionKernel
+import ClustersSelectionPhysical
+import ClustersTwo
+import CollisionClassification
+import Counterexample
+import Direct
+import FourPointCounterexample
+import GaussianClass
+import GaussianDisplacementEnergy
+import GaussianMargin
+import ImageReindex
+import PackedFaceModesAnalytic
+import PackedFaceTheorem
+import ParticleDeficit
+import ParticleEnergy
+import PeriodicGaussian
+import PhaseStripDerivative
+import PhaseStripRoots
+import PhaseStripRootsWidthEight
+import PhaseStripSlabs
+import PhaseStripVerified
+import PhysicalCellCore
+import PhysicalGroundState
+import Point22AtlasFull
+import Point22AtlasGradientLeaf
+import Point22AtlasRangeChecked
+import Point22AtlasRangeTicks
+import Point22AtlasRangesSound
+import Point22AtlasScoreLink
+import Point22AtlasScoreNumbers
+import Point22AtlasTables
+import Point22AtlasTablesChecked
+import Point22AtlasTablesPilot
+import Point22AtlasVariations
+import Point22AtlasWords
+import Point22Contraction
+import Point22CurvatureCertificate
+import Point22Interior
+import Point22Local
+import Point22LocalShape
+import Point22Theorem
+import Point22TwoModes
+import Point22TwoTreeRanges
+import Point22TwoTrees
+import Point22TwoTreesComplete
+import StripBlockProfile
+import StripChamberReduction
+import StripCuts
+import StripFiveOne
+import StripSmallTheorem
+import StripTheorem
+import StripTheoremAssembly
+import StripWitness
+
+#print axioms AlternatingMoments.firstMoment
+#print axioms AlternatingMoments.secondMoment
+#print axioms AlternatingMoments.tripleVariance_eq
+#print axioms AlternatingMoments.triple_gap_derivatives
+#print axioms AlternatingChain.weight_bounds
+#print axioms AlternatingChain.headPoly_lower
+#print axioms AlternatingChain.weight_pow81
+#print axioms AlternatingChain.weight_pow19
+#print axioms GaussianChains.physicalEnergy_eq_imageEnergy
+#print axioms GaussianChains.ordered_images_hasSum
+#print axioms GaussianChains.imageEnergy_fourier
+#print axioms GaussianChains.physicalEnergy_fourier
+#print axioms GaussianChains.imageEnergy_eq_pairScore
+#print axioms GaussianChains.physicalEnergy_four_eq_cellEnergyAt
+#print axioms GaussianChains.imageEnergy_four_eq_cellEnergyAt
+#print axioms GaussianChains.imageEnergy_four_quarter
+#print axioms GaussianChains.imageEnergy_four_displacement_lt
+#print axioms GaussianChains.sum_gap
+#print axioms GaussianChains.exists_minimumEnergy
+#print axioms GaussianChains.closure_strictGapSimplex
+#print axioms GaussianChains.widthR_gaussian_lt_two_thirds
+#print axioms GaussianChains.two_site_classification
+#print axioms GaussianChains.ClusterSeries.imageEnergy_packedSites_fourth
+#print axioms GaussianChains.PackedFace.imageEnergy_difference
+#print axioms GaussianChains.Cert.accept_sound
+#print axioms GaussianChains.Cert.bracket_sound
+#print axioms GaussianChains.Cert.Interval.roundOut_mem
+#print axioms GaussianChains.Certificate.interpolation_enclosure
+#print axioms GaussianChains.Point22.actual_word_unique
+#print axioms GaussianChains.PackedFace.theorem_three
+#print axioms GaussianChains.PackedFace.closed_face_all_nomes
+#print axioms GaussianChains.widthR_lt_two_thirds
+#print axioms GaussianChains.Root22.paper_force_root_enclosed
+#print axioms GaussianChains.Root22.mutated_bracket_rejected
+#print axioms GaussianChains.Root22.reflection_root_unique_simple
+#print axioms GaussianChains.Root22.paper_force_unique_simple
+#print axioms GaussianChains.Root22.reflection_physical_energy_enclosed
+#print axioms GaussianChains.Cert.AtlasExample.extracted_leaf_excludes
+#print axioms GaussianChains.Cert.AtlasExample.missing_child_rejected
+#print axioms GaussianChains.six_collision_two_pairs
+#print axioms GaussianChains.PhaseStrip.table2_critical_floors
+#print axioms GaussianChains.exact_cluster_locking
+#print axioms GaussianChains.cluster_ground_state_orbits
+#print axioms GaussianChains.corollary_two_exact
+#print axioms GaussianChains.corollary_two_fourth
+#print axioms GaussianChains.corollary_two_pair_polynomial
+#print axioms GaussianChains.cluster_ground_state_representatives
+#print axioms GaussianChains.proposition4
+#print axioms GaussianChains.PhaseStrip.phaseWidth_deriv_bounds
+#print axioms GaussianChains.Strip.small_floor_reduction
+#print axioms GaussianChains.product_tsum_fourier
+#print axioms GaussianChains.physical_groundState_iff
+#print axioms GaussianChains.Root22.physical_trial_beats_whole_face
+#print axioms GaussianChains.Root22.nearX_no_ground_state
+#print axioms GaussianChains.Root22.removed_child_contains_feasible
+#print axioms GaussianChains.Strip.dimerBox_energy_exclusion
+#print axioms GaussianChains.Point22.unique_captured_minimum
+#print axioms GaussianChains.Point22.Interior.all_slack_excluded
+#print axioms AlternatingMoments.firstMoment
+#print axioms AlternatingMoments.secondMoment
+#print axioms AlternatingMoments.tripleVariance_eq
+#print axioms AlternatingMoments.triple_gap_derivatives
+#print axioms GaussianChains.Strip.theorem_five
+#print axioms GaussianChains.Point22.theorem6
+#print axioms GaussianChains.Band.rowExcluded
+#print axioms GaussianChains.Point22.Atlas.atlas_localizes
+#print axioms GaussianChains.Point22.Atlas.physical_localize_all_words
+#print axioms GaussianChains.Band.Fast.first_row_excluded
+#print axioms GaussianChains.Band.Fast.first_row_missing_branch
+#print axioms GaussianChains.kernel_fourier_derivatives_uniform
+#print axioms GaussianChains.Band.checkChamber_sound
+#print axioms GaussianChains.Band.rowExcluded_of_tree
+#print axioms GaussianChains.Band.packed_of_leaf_checker
+#print axioms GaussianChains.Band.nodeSafe_leaf
+#print axioms GaussianChains.Band.nodeSafe_split
+#print axioms GaussianChains.Band.rowExcluded_of_nodeSafe
+#print axioms GaussianChains.Band.groundState_stationary
+#print axioms GaussianChains.Band.full_domain_from_scheduled_packets
+#print axioms GaussianChains.Band.Material.allExcluded
+#print axioms GaussianChains.Band.rowExcluded
+#print axioms GaussianChains.Band.Material.lowerChecked
+#print axioms GaussianChains.Band.Material.narrowChecked
+#print axioms GaussianChains.Band.Material.upperChecked
+#print axioms GaussianChains.Band.valueTest_sound
+#print axioms GaussianChains.Band.cached_valueTest_sound
+#print axioms GaussianChains.Band.centerRadius_sound
+#print axioms GaussianChains.Band.Fast.certifiedPacketCache
+#print axioms GaussianChains.Band.Fast.first_row_excluded
+#print axioms GaussianChains.Band.Fast.first_row_missing_branch
+#print axioms GaussianChains.Band.Fast.first_row_checked
+#print axioms GaussianChains.Band.Fast.checkRow_sound
+#print axioms GaussianChains.Band.Fast.checkedAnchor0
+#print axioms GaussianChains.Band.Fast.checkedAnchor1
+#print axioms GaussianChains.Band.Fast.checkedAnchor2
+#print axioms GaussianChains.Band.Fast.rangeHull_eq_range
+#print axioms GaussianChains.Band.Fast.range_sound
+#print axioms GaussianChains.Band.Fast.range_attained
+#print axioms GaussianChains.Band.Fast.rangeHull_eq_of_extrema
+#print axioms GaussianChains.Band.Fixed.row_eq_gridNode
+#print axioms GaussianChains.Band.Fixed.row_iterates_eq_gridNode
+#print axioms GaussianChains.Band.Fixed.iterate_eq
+#print axioms GaussianChains.Bifurcation.width_eight_nearby_minimizers
+#print axioms GaussianChains.Bifurcation.chart_localMin_iff_physical
+#print axioms GaussianChains.proposition4
+#print axioms GaussianChains.Root22.reflection_root_enclosed
+#print axioms GaussianChains.Root22.paper_force_root_enclosed
+#print axioms GaussianChains.Root22.wrong_upper_sign_rejected
+#print axioms GaussianChains.Root22.mutated_bracket_rejected
+#print axioms GaussianChains.Root22.witness_beats_whole_face
+#print axioms GaussianChains.Root22.physical_trial_beats_whole_face
+#print axioms GaussianChains.Root22.reflection_root_unique_simple
+#print axioms GaussianChains.Root22.paper_force_unique_simple
+#print axioms GaussianChains.Root22.reflection_energy_enclosed
+#print axioms GaussianChains.Root22.reflection_physical_energy_enclosed
+#print axioms GaussianChains.Root22.witnessX_minus_Z
+#print axioms GaussianChains.Root22.witnessX_minus_reflection
+#print axioms GaussianChains.Root22.nearX_excluded
+#print axioms GaussianChains.Root22.nearX_no_ground_state
+#print axioms GaussianChains.Root22.nearX_split_accepted
+#print axioms GaussianChains.Root22.nearX_missing_child_rejected
+#print axioms GaussianChains.Cert.AtlasExample.extracted_leaf_excludes
+#print axioms GaussianChains.Cert.AtlasExample.missing_child_rejected
+#print axioms GaussianChains.Cert.Tables.gridNode_sound
+#print axioms GaussianChains.Cert.Tables.gridNode_strip_sound
+#print axioms GaussianChains.Cert.Tables.gridNode_point_sound
+#print axioms GaussianChains.Cert.Tables.gridTable_strip_sound
+#print axioms GaussianChains.Cert.Tables.gridTable_point_sound
+#print axioms GaussianChains.Cert.Tables.gridTable_eq
+#print axioms GaussianChains.Cert.Tables.cachedStripRange_sound
+#print axioms GaussianChains.Cert.Tables.cachedStripTaylor_sound
+#print axioms GaussianChains.ImageBounds.kernel_table_enclosure
+#print axioms GaussianChains.ImageBounds.seven_image_error
+#print axioms GaussianChains.ImageBounds.enclose_seven
+#print axioms GaussianChains.ImageBounds.kernel_secondDeriv
+#print axioms GaussianChains.imageEnergy_fourier
+#print axioms GaussianChains.physicalEnergy_fourier
+#print axioms GaussianChains.spatialFourierTerm_hasSum
+#print axioms GaussianChains.kernel_fourier_derivatives_uniform
+#print axioms GaussianChains.Clusters.groundState_left_gap_tight
+#print axioms GaussianChains.Clusters.groundState_right_gap_tight
+#print axioms GaussianChains.Clusters.groundState_tight_blocks_are_antipodal
+#print axioms GaussianChains.ClusterSeries.imageEnergy_packedSites_fourth
+#print axioms GaussianChains.ClusterSeries.minimumEnergy_eq_of_packed_groundState
+#print axioms GaussianChains.ClusterSeries.minimumEnergy_fourth_of_packed_groundState
+#print axioms GaussianChains.ClusterSeries.packedEnergy_fourth_dipole
+#print axioms GaussianChains.ClusterSeries.structureFactor_packed
+#print axioms GaussianChains.ClusterSeries.imageEnergy_packedSites
+#print axioms GaussianChains.ClusterSeries.physicalEnergy_packedSites
+#print axioms GaussianChains.ClusterSeries.packed_sites_orbits_iff
+#print axioms GaussianChains.ClusterSeries.balancedPacked_is_recut
+#print axioms GaussianChains.ClusterSeries.balancedPacked_pair_orbits
+#print axioms GaussianChains.ClusterSeries.balancedPacked_representatives
+#print axioms GaussianChains.corollary_two_exact
+#print axioms GaussianChains.corollary_two_fourth
+#print axioms GaussianChains.corollary_two_pair_polynomial
+#print axioms GaussianChains.ClusterSeries.minimumEnergy_two_fourier
+#print axioms GaussianChains.Localization.normalized_energy_deficit
+#print axioms GaussianChains.Localization.arc_semicircle_deficit
+#print axioms GaussianChains.Localization.physical_energy_semicircle_deficit
+#print axioms GaussianChains.Localization.groundState_first_mode_cost_le
+#print axioms GaussianChains.Localization.sharp_discrepancy_cost
+#print axioms GaussianChains.Localization.semicircle_symmDiff_cost
+#print axioms GaussianChains.Clusters.groundState_localized_cut
+#print axioms GaussianChains.exact_cluster_locking
+#print axioms GaussianChains.cluster_ground_state_orbits
+#print axioms GaussianChains.cluster_ground_state_representatives
+#print axioms GaussianChains.Clusters.packed_midpoint_locked
+#print axioms GaussianChains.Clusters.groundState_packed_midpoint
+#print axioms GaussianChains.Clusters.groundState_packed_offsets_equal
+#print axioms GaussianChains.exists_first_mode_aligned
+#print axioms GaussianChains.Clusters.joined_groundState_balanced
+#print axioms GaussianChains.Clusters.localized_groundState_balanced
+#print axioms GaussianChains.Clusters.angular_taylor_bounds
+#print axioms GaussianChains.Clusters.gaussian_two_block_taylor
+#print axioms GaussianChains.Clusters.pairPath_derivative
+#print axioms GaussianChains.Clusters.imageEnergy_joined_taylor
+#print axioms GaussianChains.two_site_classification
+#print axioms GaussianChains.six_collision_two_pairs
+#print axioms GaussianChains.open_infimum_dipole
+#print axioms GaussianChains.dipole_lt_strict_energy
+#print axioms AlternatingParticleChains.admissible_gaussian_counterexample
+#print axioms AlternatingParticleChains.admissible_cells_and_energy_gap
+#print axioms AlternatingGaussian.Direct.shell_margin
+#print axioms AlternatingGaussian.Direct.shell_positive
+#print axioms AlternatingChains.Fourier.displacement_fixed_energy_lt
+#print axioms AlternatingParticleChains.gaussian_profile_completely_monotone
+#print axioms AlternatingParticleChains.gaussian_has_admissible_profile
+#print axioms AlternatingChains.Fourier.displacement_energy_lt
+#print axioms AlternatingChains.Fourier.displacement_energy_lt_of_nome
+#print axioms AlternatingGaussian.PhysicalCell.gaussian_energy_gap
+#print axioms AlternatingGaussian.PhysicalCell.tsum_period_images
+#print axioms AlternatingGaussian.PhysicalCell.tsum_signed_shells
+#print axioms GaussianChains.PackedFace.complexFloorSlope_contDiffAt
+#print axioms GaussianChains.PackedFace.theorem_three
+#print axioms GaussianChains.Occupation.physical_semicircle_deficit
+#print axioms AlternatingGaussian.PhysicalCell.actual_pair_difference
+#print axioms AlternatingGaussian.PhysicalCell.energy_difference
+#print axioms AlternatingGaussian.PhysicalCell.gaussian_counterexample
+#print axioms AlternatingGaussian.PhysicalCell.literal_gaussian_counterexample
+#print axioms AlternatingGaussian.PhysicalCell.periodEnergy_eq_energy
+#print axioms AlternatingGaussian.PhysicalCell.period_energy_counterexample
+#print axioms AlternatingGaussian.PhysicalCell.gaussian_weight
+#print axioms GaussianChains.PhaseStrip.phaseWidth_hasDerivAt
+#print axioms GaussianChains.PhaseStrip.table2_critical_floors
+#print axioms GaussianChains.PhaseStrip.table2_face_slope_zero
+#print axioms GaussianChains.PhaseStrip.phase_width_gt_00114
+#print axioms GaussianChains.PhaseStrip.phase_derivatives_at_eight
+#print axioms GaussianChains.PhaseStrip.table2_phase_width_ends
+#print axioms GaussianChains.PhaseStrip.slabCheck_sound
+#print axioms GaussianChains.PhaseStrip.phaseWidth_deriv_bounds
+#print axioms GaussianChains.PhaseStrip.phaseWidth_extrema
+#print axioms AlternatingGaussian.PhysicalCell.uniform_admissible
+#print axioms AlternatingGaussian.PhysicalCell.shifted_admissible
+#print axioms AlternatingGaussian.PhysicalCell.step_iff_unique_image
+#print axioms AlternatingGaussian.PhysicalCell.step_periodic
+#print axioms AlternatingGaussian.PhysicalCell.counts_uniform
+#print axioms AlternatingGaussian.PhysicalCell.counts_shifted
+#print axioms AlternatingGaussian.PhysicalCell.matches_iff_image
+#print axioms AlternatingGaussian.PhysicalCell.matches_neg
+#print axioms AlternatingGaussian.PhysicalCell.displacement_eq_zero_iff
+#print axioms GaussianChains.physical_groundState_iff
+#print axioms GaussianChains.physical_infimum_eq_minimumEnergy
+#print axioms GaussianChains.Point22.Atlas.atlas_localizes
+#print axioms GaussianChains.Point22.Atlas.physical_localize_all_words
+#print axioms GaussianChains.Point22.Atlas.gradient434_excludes_max
+#print axioms GaussianChains.Point22.Atlas.RangeTicks.checked_claimIndex
+#print axioms GaussianChains.Point22.Atlas.checkedClaim_valid
+#print axioms GaussianChains.Point22.Atlas.RangeTicks.of_check
+#print axioms GaussianChains.Point22.Atlas.atlasScore_placed
+#print axioms GaussianChains.Point22.Atlas.internalTicks_sound
+#print axioms GaussianChains.Point22.Atlas.witnessTicks_sound
+#print axioms GaussianChains.Point22.Atlas.Tables.atlasRow_sound
+#print axioms GaussianChains.Point22.Atlas.Tables.verifiedRow_sound
+#print axioms GaussianChains.Point22.Atlas.Tables.sample_band_zero
+#print axioms GaussianChains.Point22.Atlas.Tables.first_eight_rows
+#print axioms GaussianChains.Point22.Atlas.ground_atlas_local_max
+#print axioms GaussianChains.Point22.Atlas.all_words_accept
+#print axioms GaussianChains.Point22.local_contact_locking
+#print axioms GaussianChains.Point22.captured_groundState_packed
+#print axioms GaussianChains.Point22.Curvature.certifiedBounds
+#print axioms GaussianChains.Point22.Curvature.kernel₂_near
+#print axioms GaussianChains.Point22.Interior.all_slack_excluded
+#print axioms GaussianChains.Point22.Interior.groundState_has_contact
+#print axioms GaussianChains.Point22.global_shape_of_atlas
+#print axioms GaussianChains.Point22.unique_captured_minimum
+#print axioms GaussianChains.Point22.theorem6
+#print axioms GaussianChains.Point22.no_alternation_translatedTwoModes
+#print axioms GaussianChains.Point22.Atlas.two_tree_ranges_valid
+#print axioms GaussianChains.Point22.Atlas.ground_word_cases
+#print axioms GaussianChains.Point22.Atlas.physical_localize_two_trees
+#print axioms GaussianChains.Point22.Atlas.physical_localize_two_trees_checked
+#print axioms GaussianChains.Point22.Atlas.theorem6_two_trees
+#print axioms GaussianChains.Strip.ground_block_profile
+#print axioms GaussianChains.Strip.full_domain_from_support_exclusion
+#print axioms GaussianChains.Strip.gaussian_cut_conditions
+#print axioms GaussianChains.Strip.fourContacts_excluded
+#print axioms GaussianChains.Strip.physical_fourContacts_excluded
+#print axioms GaussianChains.Strip.small_floor_reduction
+#print axioms GaussianChains.Strip.theorem_five
+#print axioms GaussianChains.Strip.small_floor_full_classification
+#print axioms GaussianChains.Strip.theorem_five_of_excluded_rows
+#print axioms GaussianChains.Strip.checkDimer_sound
+#print axioms GaussianChains.Strip.dimerBox_energy_exclusion
+#print axioms GaussianChains.Strip.dimerBox_no_ground_state
