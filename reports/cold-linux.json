@@ -1,0 +1,415 @@
+{
+  "schema": 1,
+  "tier": "cold",
+  "status": "passed",
+  "jobs": 3,
+  "utc_started": "2026-11-29T20:27:40.010673+00:00",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+  "architecture": "x86_64",
+  "cpu_threads_visible": 24,
+  "python": "3.12.10",
+  "disk_free_initial_bytes": 1000205840384,
+  "project_cache_requested": false,
+  "package_cache_requested": false,
+  "project_modules_confirmed_built_from_source": 1141,
+  "central_lean_audit_executed": true,
+  "certificate_regeneration_completed": true,
+  "paper_numerics_completed": true,
+  "stages": [
+    {
+      "name": "release-inputs",
+      "status": "passed",
+      "elapsed_s": 0.071
+    },
+    {
+      "name": "representative-numerical-certificates",
+      "status": "passed",
+      "elapsed_s": 3.084
+    },
+    {
+      "name": "isolated-proof-workspace",
+      "status": "passed",
+      "elapsed_s": 2.492
+    },
+    {
+      "name": "fetch-toolchain",
+      "status": "passed",
+      "elapsed_s": 52.949
+    },
+    {
+      "name": "locked-dependencies",
+      "status": "passed",
+      "elapsed_s": 35.041
+    },
+    {
+      "name": "compile-all-project-modules",
+      "status": "passed",
+      "elapsed_s": 19347.037
+    },
+    {
+      "name": "axiom-audit",
+      "status": "passed",
+      "elapsed_s": 69.935
+    },
+    {
+      "name": "recompute-paper-numerics",
+      "status": "passed",
+      "elapsed_s": 87.166
+    },
+    {
+      "name": "regenerate-certificate-inputs",
+      "status": "passed",
+      "elapsed_s": 18.376
+    },
+    {
+      "name": "cross-check-lean-python-grid-tables",
+      "status": "passed",
+      "elapsed_s": 28.546
+    }
+  ],
+  "v110_proof_tree_sha256": "27fbe6feeffb7f0de5cd6ed703db4443f9caa173a853e16e72b3ef7ccedf1b1b",
+  "source_commit": "46c6098f56a797f8a71bd933eb820f65b5c3429f",
+  "source_status": "clean",
+  "python_certificates_replayed": {
+    "T5": "7.99 <= s <= 8.01, 1/10 <= h < 1/6, off-face exclusion; endpoint follows by feasibility",
+    "T6": "packed-face comparison and 12 contact words, 5638 atlas nodes, 6 local leaves"
+  },
+  "initial_project_oleans": 0,
+  "toolchain_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "lake": "Lake version 5.0.0-src+7e01a1b (Lean version 4.28.0)",
+  "packages": {
+    "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+    "plausible": "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "importGraph": "85b59af46828c029a9168f2f9c35119bd0721e6e",
+    "proofwidgets": "be3b2e63b1bbf496c478cef98b86972a37c1417d",
+    "aesop": "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1",
+    "Qq": "b8f98e9087e02c8553945a2c5abf07cec8e798c3",
+    "batteries": "495c008c3e3f4fb4256ff5582ddb3abf3198026f",
+    "Cli": "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+  },
+  "project_scheduler": {
+    "lake_threads": 3,
+    "targets_per_batch": 3,
+    "lean_threads_per_module": 1
+  },
+  "central_axioms": {
+    "GaussianChains.physicalEnergy_eq_imageEnergy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.ordered_images_hasSum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.imageEnergy_fourier": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.physicalEnergy_fourier": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.imageEnergy_eq_pairScore": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.physicalEnergy_four_eq_cellEnergyAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.imageEnergy_four_eq_cellEnergyAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.imageEnergy_four_quarter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.imageEnergy_four_displacement_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.sum_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.exists_minimumEnergy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.closure_strictGapSimplex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.widthR_gaussian_lt_two_thirds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.two_site_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.ClusterSeries.imageEnergy_packedSites_fourth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.PackedFace.imageEnergy_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Cert.accept_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Cert.bracket_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Cert.Interval.roundOut_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Certificate.interpolation_enclosure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Point22.actual_word_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.PackedFace.theorem_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.PackedFace.closed_face_all_nomes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.widthR_lt_two_thirds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Root22.paper_force_root_enclosed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Root22.mutated_bracket_rejected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Root22.reflection_root_unique_simple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Root22.paper_force_unique_simple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Root22.reflection_physical_energy_enclosed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Cert.AtlasExample.extracted_leaf_excludes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Cert.AtlasExample.missing_child_rejected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.six_collision_two_pairs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.PhaseStrip.table2_critical_floors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.exact_cluster_locking": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.cluster_ground_state_orbits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.corollary_two_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.corollary_two_fourth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.corollary_two_pair_polynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.cluster_ground_state_representatives": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.proposition4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.PhaseStrip.phaseWidth_deriv_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Strip.small_floor_reduction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.product_tsum_fourier": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.physical_groundState_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Root22.physical_trial_beats_whole_face": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Root22.nearX_no_ground_state": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Root22.removed_child_contains_feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Strip.dimerBox_energy_exclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Point22.unique_captured_minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Point22.Interior.all_slack_excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AlternatingMoments.firstMoment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AlternatingMoments.secondMoment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AlternatingMoments.tripleVariance_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AlternatingMoments.triple_gap_derivatives": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Strip.theorem_five": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Point22.theorem6": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Band.rowExcluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Point22.Atlas.atlas_localizes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Point22.Atlas.physical_localize_all_words": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Band.Fast.first_row_excluded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Band.Fast.first_row_missing_branch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.kernel_fourier_derivatives_uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "project_modules": 1141,
+  "source_query_sites": 264,
+  "module_queries_from": "new compilations",
+  "exit_code": 0,
+  "elapsed_s": 19644.717,
+  "disk_free_final_bytes": 991065116672
+}

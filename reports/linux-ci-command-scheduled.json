@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "tier": "quick",
+  "status": "passed",
+  "jobs": 2,
+  "utc_started": "2026-11-29T20:11:49.693310+00:00",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+  "architecture": "x86_64",
+  "cpu_threads_visible": 24,
+  "python": "3.12.10",
+  "disk_free_initial_bytes": 1000248094720,
+  "project_cache_requested": false,
+  "package_cache_requested": false,
+  "project_modules_confirmed_built_from_source": 2,
+  "central_lean_audit_executed": false,
+  "certificate_regeneration_completed": false,
+  "paper_numerics_completed": false,
+  "stages": [
+    {
+      "name": "release-inputs",
+      "status": "passed",
+      "elapsed_s": 0.229
+    },
+    {
+      "name": "representative-numerical-certificates",
+      "status": "passed",
+      "elapsed_s": 3.129
+    },
+    {
+      "name": "isolated-proof-workspace",
+      "status": "passed",
+      "elapsed_s": 2.535
+    },
+    {
+      "name": "fetch-toolchain",
+      "status": "passed",
+      "elapsed_s": 65.05
+    },
+    {
+      "name": "locked-dependencies",
+      "status": "passed",
+      "elapsed_s": 35.642
+    },
+    {
+      "name": "lean-certificate-smoke",
+      "status": "passed",
+      "elapsed_s": 61.326
+    }
+  ],
+  "v110_proof_tree_sha256": "27fbe6feeffb7f0de5cd6ed703db4443f9caa173a853e16e72b3ef7ccedf1b1b",
+  "source_commit": "46c6098f56a797f8a71bd933eb820f65b5c3429f",
+  "source_status": "clean",
+  "python_certificates_replayed": {
+    "T5": "7.99 <= s <= 8.01, 1/10 <= h < 1/6, off-face exclusion; endpoint follows by feasibility",
+    "T6": "packed-face comparison and 12 contact words, 5638 atlas nodes, 6 local leaves"
+  },
+  "initial_project_oleans": 0,
+  "toolchain_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "lean": "Lean (version 4.28.0, x86_64-unknown-linux-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)",
+  "lake": "Lake version 5.0.0-src+7e01a1b (Lean version 4.28.0)",
+  "packages": {
+    "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+    "plausible": "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "importGraph": "85b59af46828c029a9168f2f9c35119bd0721e6e",
+    "proofwidgets": "be3b2e63b1bbf496c478cef98b86972a37c1417d",
+    "aesop": "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1",
+    "Qq": "b8f98e9087e02c8553945a2c5abf07cec8e798c3",
+    "batteries": "495c008c3e3f4fb4256ff5582ddb3abf3198026f",
+    "Cli": "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e"
+  },
+  "project_scheduler": {
+    "lake_threads": 2,
+    "targets_per_batch": 2,
+    "lean_threads_per_module": 1
+  },
+  "smoke_axioms": {
+    "GaussianChains.Cert.accept_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GaussianChains.Cert.bracket_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AlternatingMoments.firstMoment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AlternatingMoments.secondMoment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AlternatingMoments.tripleVariance_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AlternatingMoments.triple_gap_derivatives": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "exit_code": 0,
+  "elapsed_s": 167.922,
+  "disk_free_final_bytes": 994680479744
+}

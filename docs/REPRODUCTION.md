@@ -67,7 +67,7 @@ Start with a new x86-64 Windows or Linux environment, not a workspace with globa
 For a Linux Docker run, start in the directory containing the [verified candidate assets](RELEASE-STATUS.md#local-release-assets). The example copies just the bundle and release metadata into a new container and pins the system packages to the [tested versions](../reports/cold-driver-inputs.json). If a package has rotated out of the Debian feed, use a Debian snapshot that contains that version.
 
 ~~~sh
-docker run -d --name chain-rc --cpus 3 --memory 5g --memory-swap 8g \
+docker run -d --name chain-rc --cpus 4 --memory 7g --memory-swap 10g \
   public.ecr.aws/docker/library/python@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db sleep infinity
 docker cp alternating-gaussian-chains-1.2.0-rc.1.bundle chain-rc:/candidate.bundle
 docker cp release.json chain-rc:/release.json
@@ -76,7 +76,7 @@ docker exec chain-rc sh -ec 'apt-get update -qq && apt-get install -y --no-insta
   zstd=1.5.4+dfsg2-5+deb12u1 xz-utils=5.4.1-1+deb12u2 ca-certificates=20250419~deb12u2'
 docker exec chain-rc git clone /candidate.bundle /source
 docker exec -w /source chain-rc python -c 'import json,subprocess; assert subprocess.check_output(["git","rev-parse","HEAD"], text=True).strip()==json.load(open("/release.json"))["git_commit"]'
-docker exec -w /source chain-rc python -B scripts/verify.py cold --jobs 2 --work-dir /verify-cold
+docker exec -w /source chain-rc python -B scripts/verify.py cold --jobs 3 --work-dir /verify-cold
 docker cp chain-rc:/verify-cold/report.json ./cold-report.json
 ~~~
 

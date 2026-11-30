@@ -1,0 +1,19 @@
+{
+  "name": "windows-full-j2",
+  "workers": 2,
+  "elapsed_seconds": 262.968,
+  "peak_sampled_tree_rss_bytes": 2160803840,
+  "samples": 1201,
+  "interval_seconds": 0.2,
+  "peak_sampled_lean_children": 1,
+  "exit_code": 15,
+  "started_utc": "2026-11-29T19:18:29Z",
+  "scope": "Interrupted Windows source-build attempt",
+  "status": "stopped",
+  "reason": "Serialized release jobs after host available physical memory fell below 0.5 GiB",
+  "project_modules_produced": 2,
+  "project_modules_required": 1141,
+  "initial_project_objects": 0,
+  "third_party_packages": "copied pinned dependency checkouts and objects",
+  "proof_commit": "05f75bce036b3b399c4b6df8eadaabfbe52ff6b5"
+}

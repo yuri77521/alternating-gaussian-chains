@@ -1,0 +1,26 @@
+{
+  "peak_simultaneously_observed_project_compilers": 2,
+  "arguments_required": [
+    "-j1"
+  ],
+  "sample_period_seconds": 0.1,
+  "observed_compiler_windows_seconds_since_first_observation": {
+    "CertTree": [
+      0.0,
+      14.7
+    ],
+    "AlternatingMoments": [
+      0.0,
+      9.472
+    ]
+  },
+  "source_commit": "46c6098f56a797f8a71bd933eb820f65b5c3429f",
+  "report": "linux-ci-command-scheduled.json",
+  "report_sha256": "2d1b5e010acd274d454995bc570b2774500c5a1382a3bec93c6a86987a03c68b",
+  "runner": "Local clean Docker container on the project host",
+  "image": "public.ecr.aws/docker/library/python@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db",
+  "cpu_quota": 1.5,
+  "memory_limit_bytes": 3221225472,
+  "memory_plus_swap_limit_bytes": 4294967296,
+  "method": "Sampled /proc for lean processes compiling the two named .lean inputs. Checked -j1 in each compiler command line. Windows are first/last observed samples; the sample period is nominal."
+}

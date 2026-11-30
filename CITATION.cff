@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "For the manuscript use preferred-citation. For the verification software cite this version and the Git commit or source-archive SHA-256 you examined."
+message: "For the manuscript use preferred-citation. The verification driver with concurrent Lake scheduling is at Git commit 46c6098f56a797f8a71bd933eb820f65b5c3429f. For the complete release candidate, cite this version and the git_commit recorded in release.json."
 type: software
 title: "Alternating Gaussian chains: proofs, certificates and reproduction software"
 authors:
@@ -13,5 +13,5 @@ preferred-citation:
     - name: "Independent Research Project"
   year: 2026
   version: "1.2.0-rc.1"
-  notes: "Unpublished bilingual research manuscript, release candidate 1.2.0-rc.1. Research coordination: yuri77521. AI research: OpenAI Codex (GPT-6.2 Astra)."
+  notes: "Unpublished bilingual research manuscript, release candidate 1.2.0-rc.1. Manuscript Git commit ba7416adbc033ffc7bd09afbe9190931d89d5052. Research coordination: yuri77521. AI research: OpenAI Codex (GPT-6.2 Astra)."
   url: "https://github.com/yuri77521/alternating-gaussian-chains"
