@@ -1,8 +1,8 @@
-# v1.2.0-rc.1 release record
+# v1.2.0 release record
 
-The candidate builds on public commit `05f75bce036b3b399c4b6df8eadaabfbe52ff6b5`, the commit tagged v1.1.0. The frozen 73-file study and formal theorem statements remain available in their original versions. The new paper editions live under `paper/`.
+The release promotes candidate `0a4fe7b299d85c73f371705ad0d4c51aaf63e5ca` and builds on public commit `05f75bce036b3b399c4b6df8eadaabfbe52ff6b5`, the commit tagged v1.1.0. The frozen 73-file study and formal theorem statements remain available in their original versions. The new paper editions live under `paper/`.
 
-The initial inventory found the six proofs, their central axiom transcript, the original paper's numerical replay, pinned upstream revisions and font notices already in the repository. The citation metadata still identified v1.0.1, the public PDFs described the earlier four-declaration supplement, and there was no Linux Actions workflow. The candidate reuses the proof tree and frozen study, with new manuscripts, verification entry points and observed run records. [Original tree](https://github.com/yuri77521/alternating-gaussian-chains/tree/05f75bce036b3b399c4b6df8eadaabfbe52ff6b5)
+The initial inventory found the six proofs, their central axiom transcript, the original paper's numerical replay, pinned upstream revisions and font notices already in the repository. The citation metadata still identified v1.0.1, the public PDFs described the earlier four-declaration supplement, and there was no Linux Actions workflow. The release reuses the proof tree and frozen study, with new manuscripts, verification entry points and observed run records. [Original tree](https://github.com/yuri77521/alternating-gaussian-chains/tree/05f75bce036b3b399c4b6df8eadaabfbe52ff6b5)
 
 ## Acceptance evidence
 
@@ -25,26 +25,26 @@ The clean Linux run at verifier commit `46c6098f56a797f8a71bd933eb820f65b5c3429f
 - The cached quick command completed on Windows in 582.25 seconds. It validated all 4,085 Lake targets and queried the central declarations against 1,141 prebuilt modules. [Cached quick receipt](../reports/quick-warm-windows.json)
 - Both live axiom audits completed on source-matched prebuilt objects. All 264 sites in the materialized project were queried and only the three standard axioms occurred. [Trust audit](TRUST-AUDIT.md)
 - The final CI command ran in a fresh Debian container in 167.922 seconds. It compiled both modules from zero project objects and checked all six selected axiom queries. Process sampling observed two compilers running concurrently for at least 9.472 seconds. [Linux command](../reports/linux-ci-command-scheduled.json) · [Scheduler observation](../reports/linux-ci-scheduler-observation.json)
-- CFF passed its versioned schema and both bibliography entries parsed. The project has a locally packageable candidate. A public tag and a DOI require separate release and deposit actions. [Citation](CITATION.md)
+- CFF passed its versioned schema and both bibliography entries parsed. The release citation uses the v1.2.0 GitHub tag. Any DOI deposit requires a separate rights decision and authorization. [Citation](CITATION.md)
 
 ## Local release assets
 
-From the clean, committed candidate checkout run the packager into a new sibling directory. The bundle preserves the exact reviewed sources and their Git history. The package provides both PDFs, a review packet with font notices and reports, a machine-readable source revision, and SHA-256 digests. Extract the bundle when following repository links in the review materials.
+From a clean checkout of the v1.2.0 tag run the packager into a new sibling directory. The bundle preserves the exact reviewed sources and their Git history. The package provides both PDFs, a review packet with font notices and reports, a machine-readable source revision, and SHA-256 digests. Extract the bundle when following repository links in the review materials.
 
 ```sh
-python -B scripts/package_candidate.py --output-dir ../chain-rc-assets
-python -B scripts/package_candidate.py --verify-dir ../chain-rc-assets
-cd ../chain-rc-assets
-git clone alternating-gaussian-chains-1.2.0-rc.1.bundle chain-rc
-git -C chain-rc rev-parse HEAD
+python -B scripts/package_candidate.py --output-dir ../chain-1.2.0-assets
+python -B scripts/package_candidate.py --verify-dir ../chain-1.2.0-assets
+cd ../chain-1.2.0-assets
+git clone alternating-gaussian-chains-1.2.0.bundle chain-1.2.0
+git -C chain-1.2.0 rev-parse HEAD
 ```
 
 The release acceptance restores the bundle into an empty directory with networking disabled in the test container, checks Git object integrity and compares both restored PDFs with the standalone assets. The detached restore receipt identifies the commit and the SHA-256 of the manifest. The Lean toolchain and external proof inputs are acquired separately when following the reproduction guide.
 
-Compare the restored HEAD with `git_commit` in `release.json`. Verify digests against the manifest obtained with this specific candidate. Git can serialize equivalent bundles differently across versions. Independent evidence requires the verification runs described in the [guide](REPRODUCTION.md).
+Compare the restored HEAD with `git_commit` in `release.json`. Verify digests against the manifest obtained with this release. Git can serialize equivalent bundles differently across versions. Independent evidence requires the verification runs described in the [guide](REPRODUCTION.md).
 
 ## Publication and remaining research questions
 
-A DOI requires an eligible deposit, verified redistribution rights and an accountable creator. The project lead controls the license, formal authorship and any external academic submission. The citation materials use the source revision and version until an authorized deposit is accepted. [Rights and deposit eligibility](RIGHTS-AND-ARCHIVING.md)
+A DOI requires an eligible deposit, verified redistribution rights and an accountable creator. Eligibility inquiries for the complete source work at Zenodo and the computational dataset at Harvard Dataverse are the current archival priorities. OSF Registries is deferred. The project lead controls formal authorship, component licenses and the file inventory for any deposit. An external Lean run is not a prerequisite for the GitHub release. The citation materials use the source revision and version until an authorized deposit is accepted. [Rights and deposit eligibility](RIGHTS-AND-ARCHIVING.md)
 
 Open mathematical questions include the sharp general locking endpoint, the boundary of strict packed-face defeat at fixed gap floor and possible coexistence there, and an explicit phase region around the isolated width-22 result. These remain open in both editions.

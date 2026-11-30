@@ -1,4 +1,4 @@
-# Reproduction guide · v1.2.0 release candidate
+# Reproduction guide · v1.2.0
 
 Run from a checkout or extracted source distribution using **CPython 3.12.10**. Choose a new sibling output directory for every invocation. See the [observed results](REPRODUCTION-RESULTS.md), [performance measurements](PERFORMANCE.md) and [theorem index](THEOREM-INDEX.md).
 
@@ -62,14 +62,14 @@ On Windows, the private toolchain ZIP is extracted with system bsdtar. If Git fo
 
 ## Cold
 
-Start with a new x86-64 Windows or Linux environment, not a workspace with global proof caches. Transfer a fresh repository clone or the candidate's Git bundle and check out its exact commit before invoking the entry point. The reference Linux userland is Debian bookworm with the official CPython 3.12.10 image. Install Git, curl, tar, zstd and CA certificates. Record the image digest, available CPU, RAM and disk. The [observed run](REPRODUCTION-RESULTS.md) gives the exact image and machine limits.
+Start with a new x86-64 Windows or Linux environment, not a workspace with global proof caches. Transfer a fresh repository clone or the release's Git bundle and check out its exact commit before invoking the entry point. The reference Linux userland is Debian bookworm with the official CPython 3.12.10 image. Install Git, curl, tar, zstd and CA certificates. Record the image digest, available CPU, RAM and disk. The [observed run](REPRODUCTION-RESULTS.md) gives the exact image and machine limits.
 
-For a Linux Docker run, start in the directory containing the [verified candidate assets](RELEASE-STATUS.md#local-release-assets). The example copies just the bundle and release metadata into a new container and pins the system packages to the [tested versions](../reports/cold-driver-inputs.json). If a package has rotated out of the Debian feed, use a Debian snapshot that contains that version.
+For a Linux Docker run, start in the directory containing the [verified release assets](RELEASE-STATUS.md#local-release-assets). The example copies just the bundle and release metadata into a new container and pins the system packages to the [tested versions](../reports/cold-driver-inputs.json). If a package has rotated out of the Debian feed, use a Debian snapshot that contains that version.
 
 ~~~sh
 docker run -d --name chain-rc --cpus 4 --memory 7g --memory-swap 10g \
   public.ecr.aws/docker/library/python@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db sleep infinity
-docker cp alternating-gaussian-chains-1.2.0-rc.1.bundle chain-rc:/candidate.bundle
+docker cp alternating-gaussian-chains-1.2.0.bundle chain-rc:/candidate.bundle
 docker cp release.json chain-rc:/release.json
 docker exec chain-rc sh -ec 'apt-get update -qq && apt-get install -y --no-install-recommends \
   git=1:2.39.5-0+deb12u3 curl=7.88.1-10+deb12u15 tar=1.34+dfsg-1.2+deb12u1 \

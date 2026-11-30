@@ -1,10 +1,10 @@
 # Alternating Gaussian chains
 
-**v1.2.0-rc.1 · Citation & Reproducibility Release**
+**v1.2.0 · Citation & Reproducibility Release**
 
 Place an even number of alternating positive and negative charges on a circle, repeat the cell periodically, and require every neighbouring gap to be at least $h$. Which configurations minimize the Gaussian interaction energy? Varying the gap floor can change the shape of the minimizing cell even with the period, particle count and interaction width fixed.
 
-[English paper](paper/paper-en.pdf) · [繁體中文論文](paper/paper-zh.pdf) · [Theorem index](docs/THEOREM-INDEX.md) · [Candidate status](docs/RELEASE-STATUS.md)
+[English paper](paper/paper-en.pdf) · [繁體中文論文](paper/paper-zh.pdf) · [Theorem index](docs/THEOREM-INDEX.md) · [Release record](docs/RELEASE-STATUS.md)
 
 ## Results and limits
 
@@ -23,7 +23,7 @@ Open questions include the sharp endpoint of general locking and the phase regio
 
 ## Verify a result
 
-Start from a checkout of the candidate and use CPython 3.12.10. The default quick command checks the versioned proof sources and reruns selected numerical certificates using Python. For a live Lean check, use the quick Lean mode described in the guide. Each run writes its report to a new directory. The guide lists the exact inputs for the full Lean rebuild and the isolated cold run, including how to choose parallelism. Check the recorded outcomes before citing a reproduction. [Reproduction guide](docs/REPRODUCTION.md) · [Observed runs](docs/REPRODUCTION-RESULTS.md) · [Performance](docs/PERFORMANCE.md)
+Start from a checkout of the v1.2.0 tag and use CPython 3.12.10. The default quick command checks the versioned proof sources and reruns selected numerical certificates using Python. For a live Lean check, use the quick Lean mode described in the guide. Each run writes its report to a new directory. The guide lists the exact inputs for the full Lean rebuild and the isolated cold run, including how to choose parallelism. Check the recorded outcomes before citing a reproduction. [Reproduction guide](docs/REPRODUCTION.md) · [Observed runs](docs/REPRODUCTION-RESULTS.md) · [Performance](docs/PERFORMANCE.md)
 
 ```sh
 python -B scripts/verify.py quick --work-dir ../chain-quick
@@ -33,4 +33,4 @@ The six existing results have Lean declarations in v1.1.0. The formal audit maps
 
 ## Cite
 
-Use the candidate version and its exact commit when referring to these manuscripts or the reproduction software. For a theorem, include its number and the declaration permalink from the index. The project credits yuri77521 for research coordination and OpenAI Codex for AI research. The provenance record describes the extent of human review and the decisions needed before a DOI deposit. [Citation guide](docs/CITATION.md) · [BibTeX](CITATION.bib) · [CFF](CITATION.cff) · [Research roles](AI-CONTRIBUTIONS.md) · [Rights and archiving](docs/RIGHTS-AND-ARCHIVING.md)
+Use the release version and its exact commit when referring to these manuscripts or the reproduction software. For a theorem, include its number and the declaration permalink from the index. The project credits yuri77521 for research coordination and OpenAI Codex for AI research. The provenance record describes the extent of human review and the decisions needed before a DOI deposit. [Citation guide](docs/CITATION.md) · [BibTeX](CITATION.bib) · [CFF](CITATION.cff) · [Research roles](AI-CONTRIBUTIONS.md) · [Rights and archiving](docs/RIGHTS-AND-ARCHIVING.md)

@@ -1,4 +1,4 @@
-"""Create local v1.2.0-rc.1 release assets from the committed candidate."""
+"""Create local v1.2.0 release assets from the committed release tree."""
 import argparse
 import hashlib
 import json
@@ -12,11 +12,11 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "05f75bce036b3b399c4b6df8eadaabfbe52ff6b5"
-VERSION = "1.2.0-rc.1"
+VERSION = "1.2.0"
 PREFIX = f"alternating-gaussian-chains-{VERSION}"
 REVIEW_FILES = (
     "README.md", "CHANGELOG.md", "AI-CONTRIBUTIONS.md", "THIRD-PARTY.md",
-    "CITATION.cff", "CITATION.bib", "docs/REVIEWER-GUIDE.md",
+    "RELEASE-NOTES.md", "CITATION.cff", "CITATION.bib", "docs/REVIEWER-GUIDE.md",
     "docs/THEOREM-INDEX.md", "docs/FORMAL-AUDIT.md", "docs/REPRODUCTION.md",
     "docs/REPRODUCTION-RESULTS.md", "docs/PERFORMANCE.md",
     "docs/CITATION.md", "docs/RIGHTS-AND-ARCHIVING.md", "docs/RELEASE-STATUS.md",
@@ -37,24 +37,29 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-ASSET_NAMES = {PREFIX + ".bundle", "paper-en.pdf", "paper-zh.pdf", "review-materials.zip", "release.json"}
+COMMON_ASSETS = {"paper-en.pdf", "paper-zh.pdf", "review-materials.zip", "release.json"}
 
 
 def verify_assets(directory):
     """Require one SHA-256 for each of the five payloads and verify all bytes."""
+    metadata = json.loads((directory / "release.json").read_text("utf-8"))
+    version = metadata["version"]
+    if version not in {VERSION, "1.2.0-rc.1"}:
+        raise ValueError("Unsupported release version.")
+    required = COMMON_ASSETS | {f"alternating-gaussian-chains-{version}.bundle"}
     names = set()
     for line in (directory / "SHA256SUMS.txt").read_text("ascii").splitlines():
         match = re.fullmatch(r"([0-9a-f]{64})  ([A-Za-z0-9.-]+)", line)
         if not match:
             raise ValueError("Malformed line in SHA256SUMS.txt")
         expected, name = match.groups()
-        if name not in ASSET_NAMES or name in names:
+        if name not in required or name in names:
             raise ValueError(f"Unexpected or duplicate asset: {name}")
         if digest(directory / name) != expected:
             raise ValueError(f"SHA-256 mismatch for {name}")
         names.add(name)
-    if names != ASSET_NAMES:
-        raise ValueError("Missing checksums for " + ", ".join(sorted(ASSET_NAMES - names)))
+    if names != required:
+        raise ValueError("Missing checksums for " + ", ".join(sorted(required - names)))
 
 
 def create_assets(destination):
@@ -72,7 +77,7 @@ def create_assets(destination):
         raise ValueError("The frozen study, Lean proofs or certificate data differ from v1.1.0.")
     if not re.search(rb'^version:\s*["\']?' + re.escape(VERSION.encode()) +
                      rb'["\']?\s*$', blob(commit, "CITATION.cff"), re.MULTILINE):
-        raise ValueError("CITATION.cff does not identify this candidate.")
+        raise ValueError("CITATION.cff does not identify this release.")
     destination.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=destination.parent) as temp:
         stage = Path(temp) / "assets"
@@ -120,6 +125,6 @@ if __name__ == "__main__":
     args = parser.parse_args()
     if args.verify_dir is not None:
         verify_assets(args.verify_dir)
-        print(f"Verified SHA-256 of all {len(ASSET_NAMES)} required payloads.")
+        print("Verified SHA-256 of all five required payloads.")
     else:
         create_assets(args.output_dir)

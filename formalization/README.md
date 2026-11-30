@@ -1,6 +1,6 @@
 # Alternating Gaussian chains · Lean 4
 
-当前候选版的三种验证入口、机器报告及缓存规则见 [Reproduction Guide](../docs/REPRODUCTION.md)。[本次公理复核](../docs/TRUST-AUDIT.md) 和 [本次运行结果](../docs/REPRODUCTION-RESULTS.md) 分别列出实测范围。
+v1.2.0 的三种验证入口、机器报告及缓存规则见 [Reproduction Guide](../docs/REPRODUCTION.md)。[本次公理复核](../docs/TRUST-AUDIT.md) 和 [本次运行结果](../docs/REPRODUCTION-RESULTS.md) 分别列出实测范围。
 
 论文 v1.0.1 的六项编号结果已全部通过 Lean。范围、直接依赖、声明名称和冷重建记录见[逐项验收表](RESULTS.md)。[公理审计入口](Axioms.lean) 与[实际输出](AXIOMS.txt) 可逐项对照。
 

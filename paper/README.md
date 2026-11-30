@@ -1,4 +1,4 @@
-# Bilingual manuscript · v1.2.0-rc.1
+# Bilingual manuscript · v1.2.0
 
 [English PDF](paper-en.pdf) · [繁體中文 PDF](paper-zh.pdf)
 
@@ -18,11 +18,13 @@ The builder stages the sources in a temporary directory. It retrieves the two pi
 
 ## Rebuild evidence
 
-The release-engineering runs used CPython 3.12.10, Tectonic 0.17.0 and the fixed timestamp 2026-11-30 00:00 UTC. Two Windows builds from the TeX sources reused the pinned font files and previously downloaded bundle resources. A Debian 12 container fetched the fonts and bundle resources and rebuilt both PDFs from the same sources. The four comparisons (two Windows repeats and two Windows-to-Linux comparisons) matched byte for byte. Both editions resolved 27 labels and 11 bibliography entries. All 24 pages were rendered for layout inspection.
+The release-candidate runs used CPython 3.12.10, Tectonic 0.17.0 and the fixed timestamp 2026-11-30 00:00 UTC. Two Windows builds from the TeX sources reused the pinned font files and previously downloaded bundle resources. A Debian 12 container fetched the fonts and bundle resources and rebuilt both PDFs from the same sources. The four comparisons (two Windows repeats and two Windows-to-Linux comparisons) matched byte for byte. Both editions resolved 27 labels and 11 bibliography entries. All 24 pages were rendered for layout inspection.
+
+For v1.2.0 the version line on the first page of each edition was promoted from rc.1 to final. Both editions were rebuilt with the pinned tools on Windows. At 75 dpi the remaining 22 pages match the candidate pixel for pixel, and the text comparison differs only in the version string. The following digests identify the final PDFs.
 
 | Edition | Pages (A4) | SHA-256 |
 |---|---:|---|
-| English | 13 | `a0b68d5de728ad3b3b6fe968aed6d9f9633e2e4bd4ae3d39b50dcbbc25344155` |
-| 繁體中文 | 11 | `7592e4607db17c24e5fe68ea4919be0e22a8ba251c505c197202151fce449c62` |
+| English | 13 | `93eb0035948a8b46cbc93c7879a65f0ab5d427778fe8ce6516803fa4851926e9` |
+| 繁體中文 | 11 | `88b3f51ec5cc931587745cd8199906cd1f203e90499e8b9b04536837033baeab` |
 
 These measurements concern typesetting and artifact identity. The mathematical results have a separate [formal consistency audit](../docs/FORMAL-AUDIT.md).
